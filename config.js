@@ -100,6 +100,7 @@ function handleFormSubmit(event) {
   const leadData = {
     nombre:      data.get('nombre')      || '',
     telefono:    data.get('telefono')     || '',
+    detenido:    data.get('detenido')     || '',
     instalacion: data.get('instalacion')  || '',
     tipo:        data.get('tipo')         || '',
     mensaje:     data.get('mensaje')      || '',
@@ -126,6 +127,7 @@ function sendEmailNotification(leadData) {
     // Fields with readable labels for the email body
     'Nombre': leadData.nombre,
     'Teléfono / WhatsApp': leadData.telefono,
+    'Persona Detenida': leadData.detenido,
     'Instalación': leadData.instalacion,
     'Tipo de Caso': leadData.tipo,
     'Mensaje': leadData.mensaje,
@@ -134,7 +136,7 @@ function sendEmailNotification(leadData) {
   };
 
   // Remove empty optional fields for cleaner email
-  ['Instalación', 'Cargos'].forEach(key => {
+  ['Persona Detenida', 'Instalación', 'Cargos'].forEach(key => {
     if (!payload[key]) delete payload[key];
   });
 
@@ -167,6 +169,7 @@ function saveToFirebaseCRM(leadData) {
     firestoreDbInstance.collection('leads').add({
       nombre:      leadData.nombre,
       telefono:    leadData.telefono,
+      detenido:    leadData.detenido,
       instalacion: leadData.instalacion,
       tipo:        leadData.tipo,
       mensaje:     leadData.mensaje,
@@ -192,6 +195,7 @@ function waFallback(leadData) {
 
   const nombre      = get('nombre');
   const telefono    = get('telefono');
+  const detenido    = get('detenido');
   const instalacion = get('instalacion');
   const tipo        = get('tipo');
   const mensaje     = get('mensaje');
@@ -213,6 +217,7 @@ function waFallback(leadData) {
     '👋 Hola Guía Federal, me comunico desde su sitio web.',
     nombre      ? `👤 Nombre: ${nombre}`            : '',
     telefono    ? `📞 Teléfono: ${telefono}`         : '',
+    detenido    ? `🪪 Detenido: ${detenido}`         : '',
     instalacion ? `🏛️ Instalación: ${instalacion}`  : '',
     tipoTexto   ? `📋 Consulta: ${tipoTexto}`        : '',
     mensaje     ? `💬 Detalles: ${mensaje}`          : '',
