@@ -362,15 +362,15 @@
       <form method="POST" class="contact-form">
         <input type="hidden" name="tipo" value="target-letter-subpoena-es">
         <div class="form-row">
-          <input type="text" name="nombre" placeholder="Su Nombre Completo" class="form-input" required>
-          <input type="text" name="telefono" placeholder="Teléfono / WhatsApp" class="form-input" required>
+          <input type="text" name="nombre" placeholder="Su Nombre Completo" class="form-input" required aria-label="Su nombre completo">
+          <input type="text" name="telefono" placeholder="Teléfono / WhatsApp" class="form-input" required aria-label="Teléfono o WhatsApp">
         </div>
         <div class="form-row">
-          <input type="text" name="detenido" placeholder="Persona notificada (si consulta por un familiar)" class="form-input">
-          <input type="text" name="instalacion" placeholder="Distrito Federal o ciudad del citatorio (ej. S.D. Cal.)" class="form-input">
+          <input type="text" name="detenido" placeholder="Persona notificada (si consulta por un familiar)" class="form-input" aria-label="Persona notificada">
+          <input type="text" name="instalacion" placeholder="Distrito Federal o ciudad del citatorio (ej. S.D. Cal.)" class="form-input" aria-label="Distrito Federal o ciudad del citatorio">
         </div>
-        <input type="text" name="cargos" placeholder="Documento recibido (ej. Target Letter, Subpoena Duces Tecum, Proffer)" class="form-input" style="margin-bottom:0.875rem;">
-        <textarea name="mensaje" placeholder="Describa brevemente la fecha de recepción, fecha límite del citatorio y sus dudas procesales (no comparta hechos incriminatorios)" class="form-textarea" required></textarea>
+        <input type="text" name="cargos" placeholder="Documento recibido (ej. Target Letter, Subpoena Duces Tecum, Proffer)" class="form-input" style="margin-bottom:0.875rem;" aria-label="Documento federal recibido">
+        <textarea name="mensaje" placeholder="Describa brevemente la fecha de recepción, fecha límite del citatorio y sus dudas procesales (no comparta hechos incriminatorios)" class="form-textarea" required aria-label="Describa brevemente la fecha de recepción, fecha límite del citatorio y sus dudas procesales (no comparta hechos incriminatorios)"></textarea>
         <button type="submit" class="btn-submit">Solicitar Orientación Procesal Confidencial</button>
       </form>
     </div>

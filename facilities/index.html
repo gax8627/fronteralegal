@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Directorio de Prisiones en San Diego y el 9no Circuito | Guía Federal</title>
-<meta name="description" content="Directorio técnico de instalaciones federales en el 9no Circuito (CA, AZ, NV). Información sobre MCC San Diego, Terminal Island, Victorville y más centros del BOP.">
+<meta name="description" content="Directorio de prisiones federales en el 9no Circuito (CA, AZ, NV): MCC San Diego, Terminal Island, Victorville y centros BOP.">
 <meta property="og:title" content="Directorio de Prisiones 9no Circuito | Guía Federal">
-<meta property="og:description" content="Guía para familias en el Distrito Sur de California (CASD) y todo el 9no Circuito. Reglas de visita, créditos FSA y auditoría técnica por instalación.">
+<meta property="og:description" content="Directorio de prisiones federales en el 9no Circuito (CA, AZ, NV): MCC San Diego, Terminal Island, Victorville y centros BOP.">
 <meta property="og:image" content="https://www.guiafederal.net/assets/brand-og.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -403,11 +403,11 @@
         </div>
         <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
           <div class="form-row">
-            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required>
-            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp">
+            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required aria-label="Su nombre completo">
+            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp" aria-label="Teléfono o WhatsApp">
           </div>
-          <input class="form-input" type="text" name="instalacion" placeholder="Instalación y estado (ej: FCI Seagoville, TX)" required>
-          <select class="form-select" name="tipo">
+          <input class="form-input" type="text" name="instalacion" placeholder="Instalación y estado (ej: FCI Seagoville, TX)" required aria-label="Estado o instalación del detenido">
+          <select class="form-select" name="tipo" aria-label="Tipo de consulta">
             <option value="" disabled selected>Tipo de consulta</option>
             <option value="fsa">Créditos FSA / ETC</option>
             <option value="rdap">Programa RDAP</option>
@@ -417,7 +417,7 @@
             <option value="ice">Caso ICE / Detención migratoria</option>
             <option value="otro">Otro</option>
           </select>
-          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente la situación de su familiar..." rows="4"></textarea>
+          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente la situación de su familiar..." rows="4" aria-label="Describa brevemente la situación de su familiar"></textarea>
           <button type="submit" class="btn-submit">Enviar Consulta →</button>
           <p style="font-size: 0.8rem; color: var(--text-faint); margin-top: 0.75rem; text-align: center;">Sus datos son confidenciales y nunca se comparten con terceros.</p>
         </form>

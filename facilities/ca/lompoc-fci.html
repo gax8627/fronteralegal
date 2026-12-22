@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FCI Lompoc — Seguridad Media California | Guía Federal</title>
-<meta name="description" content="Guía completa para familias con detenidos en FCI Lompoc: visitas, llamadas, depósitos y programas RDAP/FSA disponibles en esta instalación de California.">
+<meta name="description" content="Guía para familias en FCI Lompoc, CA: reglas de visitas, llamadas, depósitos y elegibilidad para programas RDAP y créditos FSA.">
 <meta property="og:title" content="FCI Lompoc: Guía para Familias | Guía Federal">
-<meta property="og:description" content="Información técnica sobre FCI Lompoc. Cómo comunicarse, reglas de visita y auditoría de créditos de tiempo ganado (FSA).">
+<meta property="og:description" content="Guía para familias en FCI Lompoc, CA: reglas de visitas, llamadas, depósitos y elegibilidad para programas RDAP y créditos FSA.">
 <meta property="og:image" content="https://www.guiafederal.net/assets/brand-og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../index.css">
+<link rel="preload" as="image" href="/assets/hero-facilities.png" fetchpriority="high">
 <script src="../../config.js" defer></script>
 <script type="application/ld+json">
 {
@@ -98,7 +99,7 @@
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-bg-container">
-      <img src="/assets/hero-facilities.png" alt="FCI Lompoc California" class="hero-visual" loading="lazy">
+      <img src="/assets/hero-facilities.png" alt="FCI Lompoc California" class="hero-visual" loading="eager" fetchpriority="high">
     </div>
     <div class="hero-content container">
       <div style="margin-bottom:1.5rem; display:flex; justify-content:center; gap:0.75rem; align-items:center;">
@@ -267,11 +268,11 @@
         </div>
         <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
           <div class="form-row">
-            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required>
-            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp">
+            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required aria-label="Su nombre completo">
+            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp" aria-label="Teléfono o WhatsApp">
           </div>
-          <input class="form-input" type="text" name="instalacion" value="FCI Lompoc, CA" readonly style="opacity:0.7;">
-          <select class="form-select" name="tipo">
+          <input class="form-input" type="text" name="instalacion" value="FCI Lompoc, CA" readonly style="opacity:0.7;" aria-label="Instalación federal: FCI Lompoc, CA">
+          <select class="form-select" name="tipo" aria-label="Tipo de consulta">
             <option value="" disabled selected>Tipo de consulta</option>
             <option value="fsa">Créditos FSA / ETC</option>
             <option value="rdap">Programa RDAP</option>
@@ -280,7 +281,7 @@
             <option value="visita">Información de visitas</option>
             <option value="otro">Otro</option>
           </select>
-          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente la situación de su familiar en FCI Lompoc..." rows="4"></textarea>
+          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente la situación de su familiar en FCI Lompoc..." rows="4" aria-label="Describa brevemente la situación de su familiar en FCI Lompoc"></textarea>
           <button type="submit" class="btn-submit">Enviar Consulta →</button>
           <p style="font-size: 0.8rem; color: var(--text-faint); margin-top: 0.75rem; text-align: center;">Sus datos son confidenciales y nunca se comparten con terceros.</p>
         </form>

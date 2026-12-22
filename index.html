@@ -718,12 +718,12 @@
           <h3 style="font-size:1.25rem;margin-bottom:1.5rem;">Cuéntenos su Situación</h3>
           <form class="contact-form" method="POST" id="contactForm" onsubmit="handleFormSubmit(event)">
             <div class="form-row">
-              <input type="text" name="nombre" placeholder="Su nombre completo" required class="form-input">
-              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input">
+              <input type="text" name="nombre" placeholder="Su nombre completo" required class="form-input" aria-label="Su nombre completo">
+              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input" aria-label="Teléfono o WhatsApp">
             </div>
             <div class="form-row">
-              <input type="text" name="instalacion" placeholder="Estado o instalación del detenido (si sabe)" class="form-input">
-              <select name="tipo" class="form-input form-select">
+              <input type="text" name="instalacion" placeholder="Estado o instalación del detenido (si sabe)" class="form-input" aria-label="Estado o instalación del detenido">
+              <select name="tipo" class="form-input form-select" aria-label="Tipo de caso">
                 <option value="">Tipo de caso...</option>
                 <option value="Arresto reciente">Arresto federal reciente</option>
                 <option value="Audiencia detencion">Audiencia de detención próxima</option>
@@ -735,7 +735,7 @@
                 <option value="Otro">Otro</option>
               </select>
             </div>
-            <textarea name="mensaje" placeholder="Cuéntenos brevemente qué pasó y cuándo..." class="form-textarea"></textarea>
+            <textarea name="mensaje" placeholder="Cuéntenos brevemente qué pasó y cuándo..." class="form-textarea" aria-label="Cuéntenos brevemente qué pasó y cuándo"></textarea>
             <button type="submit" class="btn-submit">Enviar Consulta →</button>
           </form>
         </div>
@@ -779,6 +779,9 @@
       <ul>
         <li><a href="/facilities">Directorio de Prisiones</a></li>
         <li><a href="/blog">Blog de Recursos</a></li>
+        <li><a href="/sobre-nosotros">Sobre Nosotros</a></li>
+        <li><a href="/politica-editorial">Política Editorial</a></li>
+        <li><a href="/privacidad">Privacidad</a></li>
         <li><a href="/disclaimer">Aviso Legal</a></li>
       </ul>
     </div>
@@ -810,7 +813,7 @@
                   '\nRegión: ' + wzAnswers.region +
                   '\nUrgencia: ' + wzAnswers.urgency;
     var waMsg = 'Hola Guía Federal, contacto desde su sitio web.\n\n' + summary + '\n\nNecesito orientación sobre el proceso federal.';
-    var waNum = (typeof nexConfig !== 'undefined') ? nexConfig.whatsappNumber : '1234567890';
+    var waNum = (typeof nexConfig !== 'undefined') ? nexConfig.whatsappNumber : '526633040096';
     document.getElementById('wz-summary').textContent = summary.replace(/\n/g, ' · ');
     document.getElementById('wz-wa-link').href = 'https://wa.me/' + waNum + '?text=' + encodeURIComponent(waMsg);
     document.getElementById('wz-result').style.display = 'block';

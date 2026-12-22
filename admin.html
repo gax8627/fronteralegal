@@ -208,7 +208,7 @@
       <!-- Action & Filter Bar -->
       <div class="flex flex-col md:flex-row gap-4 justify-between items-center bg-white/5 border border-white/5 rounded-xl p-4 glass-panel">
         <div class="w-full md:w-72 relative">
-          <input type="text" id="crm-search" oninput="filterLeadsTable()" class="input-glass w-full rounded-lg px-4 py-2 pl-9 text-xs focus:outline-none" placeholder="Buscar por nombre, caso o prisión...">
+          <input type="text" id="crm-search" oninput="filterLeadsTable()" class="input-glass w-full rounded-lg px-4 py-2 pl-9 text-xs focus:outline-none" placeholder="Buscar por nombre, caso o prisión..." aria-label="Buscar por nombre, caso o prisión...">
           <span class="absolute left-3 top-2.5 text-slate-500 text-xs">🔍</span>
         </div>
         <div class="flex gap-2 w-full md:w-auto">
@@ -253,11 +253,11 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Sentencia Total (Meses)</label>
-              <input type="number" id="fsa-sentence" oninput="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" value="60">
+              <input type="number" id="fsa-sentence" oninput="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" value="60" aria-label="Fsa sentence">
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Espera en Tránsito (Meses)</label>
-              <input type="number" id="fsa-transit" oninput="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" value="3" placeholder="Fase de pre-designación">
+              <input type="number" id="fsa-transit" oninput="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" value="3" placeholder="Fase de pre-designación" aria-label="Fase de pre-designación">
               <span class="text-[10px] text-slate-500 mt-1 block leading-tight">Espera en cárcel local post-sentencia. Acumula tiempo servido pero 0 créditos FSA.</span>
             </div>
           </div>
@@ -265,14 +265,14 @@
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
               <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Evaluación de Riesgo PATTERN</label>
-              <select id="fsa-risk" onchange="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none">
+              <select id="fsa-risk" onchange="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" aria-label="Fsa risk">
                 <option value="15">Mínimo / Bajo (Gana 15 días por cada 30 servidos)</option>
                 <option value="10">Medio / Alto (Gana 10 días por cada 30 servidos)</option>
               </select>
             </div>
             <div>
               <label class="block text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">Programa de Reducción RDAP</label>
-              <select id="fsa-rdap" onchange="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none">
+              <select id="fsa-rdap" onchange="calculateFsa()" class="input-glass w-full rounded-lg px-4 py-2.5 text-sm focus:outline-none" aria-label="Fsa rdap">
                 <option value="1">Sí (Califica para -12 meses de descuento)</option>
                 <option value="0">No elegible / Sin reducción</option>
               </select>
@@ -340,50 +340,50 @@
       <div class="grid grid-cols-2 gap-4">
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Nombre del Cliente</label>
-          <input type="text" id="add-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" required placeholder="Nombre completo">
+          <input type="text" id="add-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" required placeholder="Nombre completo" aria-label="Nombre completo">
         </div>
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Teléfono de Contacto</label>
-          <input type="text" id="add-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" required placeholder="+1 619 ...">
+          <input type="text" id="add-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" required placeholder="+1 619 ..." aria-label="+1 619 ...">
         </div>
       </div>
 
       <div class="grid grid-cols-2 gap-4">
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Email</label>
-          <input type="email" id="add-email" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="cliente@correo.com">
+          <input type="email" id="add-email" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="cliente@correo.com" aria-label="cliente@correo.com">
         </div>
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Prisión / Instalación</label>
-          <input type="text" id="add-instalacion" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. MCC San Diego">
+          <input type="text" id="add-instalacion" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. MCC San Diego" aria-label="e.g. MCC San Diego">
         </div>
       </div>
 
       <div class="grid grid-cols-2 gap-4">
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Tipo de Servicio</label>
-          <input type="text" id="add-tipo" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. Auditoría FSA">
+          <input type="text" id="add-tipo" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. Auditoría FSA" aria-label="e.g. Auditoría FSA">
         </div>
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Cargos Federales</label>
-          <input type="text" id="add-cargos" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. 18 U.S.C. § 841">
+          <input type="text" id="add-cargos" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="e.g. 18 U.S.C. § 841" aria-label="e.g. 18 U.S.C. § 841">
         </div>
       </div>
 
       <div class="border-t border-white/5 pt-4 grid grid-cols-2 gap-4">
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Nombre del Familiar</label>
-          <input type="text" id="add-familiar-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="Esposa, Madre, etc.">
+          <input type="text" id="add-familiar-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="Esposa, Madre, etc." aria-label="Esposa, Madre, etc.">
         </div>
         <div>
           <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Teléfono del Familiar</label>
-          <input type="text" id="add-familiar-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="+52 ...">
+          <input type="text" id="add-familiar-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none" placeholder="+52 ..." aria-label="+52 ...">
         </div>
       </div>
 
       <div class="pt-2">
         <label class="block text-slate-400 font-bold mb-1 uppercase tracking-wider">Notas Iniciales del Caso</label>
-        <textarea id="add-notas" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none h-20" placeholder="Historial del cliente, estado actual del arresto..."></textarea>
+        <textarea id="add-notas" class="input-glass w-full rounded-lg px-3 py-2 text-sm focus:outline-none h-20" placeholder="Historial del cliente, estado actual del arresto..." aria-label="Historial del cliente, estado actual del arresto..."></textarea>
       </div>
 
       <button type="submit" class="w-full bg-gradient-to-r from-red-600 to-indigo-600 text-white font-bold py-3 rounded-lg hover:brightness-110 active:scale-[0.99] transition-all text-xs tracking-wider uppercase mt-4">Guardar Caso en Base de Datos</button>
@@ -427,17 +427,17 @@
         <div class="space-y-3">
           <div>
             <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Nombre Completo</label>
-            <input type="text" id="dr-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="Nombre del detenido">
+            <input type="text" id="dr-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="Nombre del detenido" aria-label="Nombre del detenido">
           </div>
           
           <div class="grid grid-cols-2 gap-3">
             <div>
               <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Teléfono Cliente</label>
-              <input type="text" id="dr-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="+1 ...">
+              <input type="text" id="dr-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="+1 ..." aria-label="+1 ...">
             </div>
             <div>
               <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Email</label>
-              <input type="text" id="dr-email" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="correo@ejemplo.com">
+              <input type="text" id="dr-email" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="correo@ejemplo.com" aria-label="correo@ejemplo.com">
             </div>
           </div>
         </div>
@@ -452,11 +452,11 @@
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Instalación Federal</label>
-            <input type="text" id="dr-instalacion" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. MCC San Diego">
+            <input type="text" id="dr-instalacion" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. MCC San Diego" aria-label="e.g. MCC San Diego">
           </div>
           <div>
             <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Cargos Penales</label>
-            <input type="text" id="dr-cargos" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. 18 U.S.C. § 841">
+            <input type="text" id="dr-cargos" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. 18 U.S.C. § 841" aria-label="e.g. 18 U.S.C. § 841">
           </div>
         </div>
       </div>
@@ -470,11 +470,11 @@
         <div class="grid grid-cols-2 gap-3">
           <div>
             <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Nombre Familiar</label>
-            <input type="text" id="dr-familiar-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. Esposa, Hermana">
+            <input type="text" id="dr-familiar-nombre" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="e.g. Esposa, Hermana" aria-label="e.g. Esposa, Hermana">
           </div>
           <div>
             <label class="block text-slate-400 font-bold uppercase tracking-wider text-[9px] mb-1">Teléfono Familiar</label>
-            <input type="text" id="dr-familiar-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="+52 ...">
+            <input type="text" id="dr-familiar-telefono" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none placeholder-slate-600" placeholder="+52 ..." aria-label="+52 ...">
           </div>
         </div>
 
@@ -511,7 +511,7 @@
                 <span class="text-[9px] text-slate-500">Descuentos iniciales activados</span>
               </div>
             </div>
-            <input type="checkbox" id="dr-chk-counselor" class="rounded border-slate-700 text-red-600 focus:ring-red-600 bg-slate-950 h-4.5 w-4.5 cursor-pointer">
+            <input type="checkbox" id="dr-chk-counselor" class="rounded border-slate-700 text-red-600 focus:ring-red-600 bg-slate-950 h-4.5 w-4.5 cursor-pointer" aria-label="Dr chk counselor">
           </label>
           
           <label class="flex items-center justify-between p-3 bg-slate-950/45 border border-white/5 rounded-xl cursor-pointer hover:border-red-500/20 transition-all select-none">
@@ -522,7 +522,7 @@
                 <span class="text-[9px] text-slate-500">Acumulación de días activos activa</span>
               </div>
             </div>
-            <input type="checkbox" id="dr-chk-assigned" class="rounded border-slate-700 text-red-600 focus:ring-red-600 bg-slate-950 h-4.5 w-4.5 cursor-pointer">
+            <input type="checkbox" id="dr-chk-assigned" class="rounded border-slate-700 text-red-600 focus:ring-red-600 bg-slate-950 h-4.5 w-4.5 cursor-pointer" aria-label="Dr chk assigned">
           </label>
         </div>
       </div>
@@ -591,7 +591,7 @@
         
         <div class="space-y-3">
           <p class="text-slate-400 text-[10px] leading-relaxed">Bitácora administrativa para registrar estados del PSR, negociaciones del Fiscal en CASD, llamadas con familiares o plazos de apelación.</p>
-          <textarea id="dr-notas" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none h-80 resize-none" placeholder="Escriba aquí los avances y notas del caso..."></textarea>
+          <textarea id="dr-notas" class="input-glass w-full rounded-lg px-3 py-2 text-xs focus:outline-none h-80 resize-none" placeholder="Escriba aquí los avances y notas del caso..." aria-label="Escriba aquí los avances y notas del caso..."></textarea>
         </div>
       </div>
     </div>
@@ -855,7 +855,7 @@ function renderLeadsTable(leads) {
       <td class="py-4 px-6 text-xs">${escapeHtml(lead.telefono)}<br><span class="text-slate-500 font-medium">${escapeHtml(lead.email || 'vía formulario')}</span></td>
       <td class="py-4 px-6 text-xs">${escapeHtml(lead.instalacion || 'No especificada')}<br><span class="text-slate-500 font-medium">${escapeHtml(lead.tipo || 'Consulta General')}</span></td>
       <td class="py-4 px-6">
-        <select onchange="changeLeadStatus('${lead.id}', this.value)" class="badge-liquid border text-xs px-2.5 py-1 rounded-full bg-slate-900 cursor-pointer ${badgeClass}">
+        <select onchange="changeLeadStatus('${lead.id}', this.value)" class="badge-liquid border text-xs px-2.5 py-1 rounded-full bg-slate-900 cursor-pointer ${badgeClass}" aria-label="Seleccionar opción">
           <option value="Urgente" ${lead.estado === 'Urgente' ? 'selected' : ''}>Urgente</option>
           <option value="En Espera" ${lead.estado === 'En Espera' ? 'selected' : ''}>En Espera</option>
           <option value="Atendido" ${lead.estado === 'Atendido' ? 'selected' : ''}>Atendido</option>

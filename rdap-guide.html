@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guía RDAP: Hasta 12 Meses de Reducción | Guía Federal</title>
-<meta name="description" content="Guía completa sobre el programa RDAP del BOP. Requisitos de elegibilidad, fases del tratamiento y cómo obtener hasta 12 meses de reducción de sentencia federal.">
+<meta name="description" content="Guía del programa RDAP del BOP: requisitos, fases del tratamiento y cómo lograr hasta 12 meses menos de sentencia federal.">
 <meta property="og:title" content="Guía RDAP: Reducción de Sentencia de hasta 12 meses | Guía Federal">
-<meta property="og:description" content="El programa RDAP puede reducir su sentencia significativamente. Conozca los requisitos, las 3 fases y cómo aseguramos su entrada exitosa. Consulta gratuita.">
+<meta property="og:description" content="Guía del programa RDAP del BOP: requisitos, fases del tratamiento y cómo lograr hasta 12 meses menos de sentencia federal.">
 <meta property="og:image" content="https://www.guiafederal.net/assets/brand-og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -31,12 +31,11 @@
   ]
 }
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Cómo Calificar para el Programa RDAP",
-  "description": "Pasos técnicos para solicitar y calificar para el Programa Residencial de Abuso de Sustancias (RDAP) del BOP.",
+  "description": "Guía del programa RDAP del BOP: requisitos, fases del tratamiento y cómo lograr hasta 12 meses menos de sentencia federal.",
   "step": [
     {
       "@type": "HowToStep",
@@ -54,8 +53,7 @@
       "text": "Una vez admitido, el interno debe completar las 3 fases: Institucional, Institucional de Seguimiento y Comunitaria."
     }
   ]
-}
-</script>
+}</script>
 <!-- Global site tag (gtag.js) - Google Analytics Placeholder -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PHVX56HM"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DZMMY9WJS"></script>
@@ -157,7 +155,7 @@
         <div style="display:flex; flex-direction:column; gap:1.25rem;">
           <div>
             <label style="display:block; font-size:0.88rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">1. Sentencia Total Impuesta por el Juez:</label>
-            <select id="rdap-q-sentence" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <select id="rdap-q-sentence" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Rdap q sentence">
               <option value="12">37 meses o más (Hasta 12 meses menos)</option>
               <option value="9">31 a 36 meses (Hasta 9 meses menos)</option>
               <option value="6">Menos de 31 meses (Hasta 6 meses menos)</option>
@@ -166,7 +164,7 @@
 
           <div>
             <label style="display:block; font-size:0.88rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">2. ¿Existe condena por delito violento o sexual (18 U.S.C. § 3621(e)(5)(B))?:</label>
-            <select id="rdap-q-violent" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <select id="rdap-q-violent" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Rdap q violent">
               <option value="no">No — Delito no violento / Delito de drogas / Cuello blanco / Mula ciega</option>
               <option value="yes">Sí — Homicidio, robo a mano armada, delito sexual o arma de fuego calificada</option>
             </select>
@@ -174,7 +172,7 @@
 
           <div>
             <label style="display:block; font-size:0.88rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">3. ¿Hay registro de consumo/abuso de alcohol o sustancias en los 12m previas al arresto?:</label>
-            <select id="rdap-q-history" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <select id="rdap-q-history" onchange="runRdapQuiz()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Rdap q history">
               <option value="yes">Sí — Mencionados en el PSR (Pre-Sentence Report) o informe médico</option>
               <option value="maybe">No estoy seguro — Necesito auditar el PSR</option>
               <option value="no">No — No se registró en el expediente inicial</option>
@@ -384,19 +382,19 @@
           <h3 style="font-size:1.25rem;margin-bottom:1.5rem;">Evaluar Elegibilidad RDAP</h3>
           <form class="contact-form" method="POST" id="contactForm" onsubmit="handleFormSubmit(event)">
             <div class="form-row">
-              <input type="text" name="nombre" placeholder="Nombre completo" required class="form-input">
-              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input">
+              <input type="text" name="nombre" placeholder="Nombre completo" required class="form-input" aria-label="Nombre completo">
+              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input" aria-label="Teléfono / WhatsApp">
             </div>
             <div class="form-row">
-              <input type="text" name="instalacion" placeholder="Instalación BOP actual" class="form-input">
-              <select name="tipo" class="form-input form-select">
+              <input type="text" name="instalacion" placeholder="Instalación BOP actual" class="form-input" aria-label="Instalación BOP actual">
+              <select name="tipo" class="form-input form-select" aria-label="Tipo">
                 <option value="RDAP">Programa RDAP</option>
                 <option value="FSA">Créditos FSA</option>
                 <option value="Administrativo">Remedio Administrativo</option>
                 <option value="Otro">Otro</option>
               </select>
             </div>
-            <textarea name="mensaje" placeholder="Duración de sentencia, tipo de delito, tiempo restante, ¿hay historial de sustancias en el PSR?" class="form-textarea"></textarea>
+            <textarea name="mensaje" placeholder="Duración de sentencia, tipo de delito, tiempo restante, ¿hay historial de sustancias en el PSR?" class="form-textarea" aria-label="Duración de sentencia, tipo de delito, tiempo restante, ¿hay historial de sustancias en el PSR?"></textarea>
             <button type="submit" class="btn-submit">Solicitar Evaluación RDAP →</button>
           </form>
         </div>

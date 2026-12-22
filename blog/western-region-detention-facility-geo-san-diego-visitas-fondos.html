@@ -382,15 +382,15 @@
       <form method="POST" class="contact-form">
         <input type="hidden" name="tipo" value="geo-san-diego-visitas-fondos">
         <div class="form-row">
-          <input type="text" name="nombre" placeholder="Su Nombre" class="form-input" required>
-          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required>
+          <input type="text" name="nombre" placeholder="Su Nombre" class="form-input" required aria-label="Su nombre completo">
+          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required aria-label="Teléfono o WhatsApp">
         </div>
         <div class="form-row">
-          <input type="text" name="detenido" placeholder="Nombre completo de la persona detenida" class="form-input">
-          <input type="text" name="instalacion" placeholder="Instalación (ej. GEO San Diego, MCC, Otay Mesa)" class="form-input" value="GEO Western Region San Diego">
+          <input type="text" name="detenido" placeholder="Nombre completo de la persona detenida" class="form-input" aria-label="Nombre completo de la persona detenida">
+          <input type="text" name="instalacion" placeholder="Instalación (ej. GEO San Diego, MCC, Otay Mesa)" class="form-input" value="GEO Western Region San Diego" aria-label="Estado o instalación del detenido">
         </div>
-        <input type="text" name="cargos" placeholder="Cargos o situación (ej. garita, fianza federal, traslado)" class="form-input" style="margin-bottom:0.875rem;">
-        <textarea name="mensaje" placeholder="Cuéntenos brevemente cuándo ocurrió el arresto y qué etapa procesal enfrenta" class="form-textarea" required></textarea>
+        <input type="text" name="cargos" placeholder="Cargos o situación (ej. garita, fianza federal, traslado)" class="form-input" style="margin-bottom:0.875rem;" aria-label="Cargos o situación procesal">
+        <textarea name="mensaje" placeholder="Cuéntenos brevemente cuándo ocurrió el arresto y qué etapa procesal enfrenta" class="form-textarea" required aria-label="Cuéntenos brevemente cuándo ocurrió el arresto y qué etapa procesal enfrenta"></textarea>
         <button type="submit" class="btn-submit">Solicitar Orientación Procesal Confidencial</button>
       </form>
     </div>

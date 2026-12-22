@@ -355,15 +355,15 @@
       <form method="POST" class="contact-form">
         <input type="hidden" name="tipo" value="auto-confiscado-cbp-visa-212a2c">
         <div class="form-row">
-          <input type="text" name="nombre" placeholder="Su Nombre" class="form-input" required>
-          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required>
+          <input type="text" name="nombre" placeholder="Su Nombre" class="form-input" required aria-label="Su nombre completo">
+          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required aria-label="Teléfono o WhatsApp">
         </div>
         <div class="form-row">
-          <input type="text" name="detenido" placeholder="Nombre del titular del vehículo o visa" class="form-input">
-          <input type="text" name="instalacion" placeholder="Garita / Oficina (ej. San Ysidro, Otay Mesa, FP&amp;F)" class="form-input" value="CBP FP&amp;F San Diego">
+          <input type="text" name="detenido" placeholder="Nombre del titular del vehículo o visa" class="form-input" aria-label="Nombre del titular del vehículo o visa">
+          <input type="text" name="instalacion" placeholder="Garita / Oficina (ej. San Ysidro, Otay Mesa, FP&amp;F)" class="form-input" value="CBP FP&amp;F San Diego" aria-label="Garita u oficina de CBP">
         </div>
-        <input type="text" name="cargos" placeholder="Situación (ej. Notice of Seizure, visa 212(a)(2)(C), SENTRI)" class="form-input" style="margin-bottom:0.875rem;">
-        <textarea name="mensaje" placeholder="Indique fecha del decomiso, si el auto está financiado y si recibió carta de FP&amp;F" class="form-textarea" required></textarea>
+        <input type="text" name="cargos" placeholder="Situación (ej. Notice of Seizure, visa 212(a)(2)(C), SENTRI)" class="form-input" style="margin-bottom:0.875rem;" aria-label="Situación del decomiso o visa">
+        <textarea name="mensaje" placeholder="Indique fecha del decomiso, si el auto está financiado y si recibió carta de FP&amp;F" class="form-textarea" required aria-label="Indique fecha del decomiso, si el auto está financiado y si recibió carta de FP&F"></textarea>
         <button type="submit" class="btn-submit">Solicitar Orientación Procesal Confidencial</button>
       </form>
     </div>

@@ -374,15 +374,15 @@
       <form method="POST" class="contact-form">
         <input type="hidden" name="tipo" value="federal-bail-nebbia-en">
         <div class="form-row">
-          <input type="text" name="nombre" placeholder="Your Full Name" class="form-input" required>
-          <input type="text" name="telefono" placeholder="Phone / WhatsApp" class="form-input" required>
+          <input type="text" name="nombre" placeholder="Your Full Name" class="form-input" required aria-label="Your full name">
+          <input type="text" name="telefono" placeholder="Phone / WhatsApp" class="form-input" required aria-label="Phone or WhatsApp">
         </div>
         <div class="form-row">
-          <input type="text" name="detenido" placeholder="Detained Person's Full Name" class="form-input">
-          <input type="text" name="instalacion" placeholder="Detention Facility or Federal District (e.g., MCC San Diego)" class="form-input">
+          <input type="text" name="detenido" placeholder="Detained Person's Full Name" class="form-input" aria-label="Detained person's full name">
+          <input type="text" name="instalacion" placeholder="Detention Facility or Federal District (e.g., MCC San Diego)" class="form-input" aria-label="Detention facility or federal district">
         </div>
-        <input type="text" name="cargos" placeholder="Federal Charges or Stage (e.g., Detention Hearing, Nebbia Hold)" class="form-input" style="margin-bottom:0.875rem;">
-        <textarea name="mensaje" placeholder="Briefly describe the arrest date, upcoming hearing date, and what procedural questions your family has" class="form-textarea" required></textarea>
+        <input type="text" name="cargos" placeholder="Federal Charges or Stage (e.g., Detention Hearing, Nebbia Hold)" class="form-input" style="margin-bottom:0.875rem;" aria-label="Federal charges or stage">
+        <textarea name="mensaje" placeholder="Briefly describe the arrest date, upcoming hearing date, and what procedural questions your family has" class="form-textarea" required aria-label="Briefly describe the arrest date, upcoming hearing date, and what procedural questions your family has"></textarea>
         <button type="submit" class="btn-submit">Request Confidential Procedural Guidance</button>
       </form>
     </div>

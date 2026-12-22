@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MCC San Diego — Prisión Federal Pre-Trial | Guía Federal</title>
-<meta name="description" content="Guía completa del Metropolitan Correctional Center (MCC) en San Diego: cómo localizar a un interno, visitas, depósitos, llamadas GTL y procedimientos del CASD.">
+<meta name="description" content="Guía del MCC San Diego: cómo localizar internos, horarios de visita, depósitos, llamadas GTL y audiencias federales en CASD.">
 <meta property="og:title" content="MCC San Diego: Guía para Familias | Guía Federal">
-<meta property="og:description" content="Estrategias técnicas de supervivencia pre-trial en MCC San Diego. Todo sobre visitas, TRUFACS, y comunicación con abogados en el Distrito Sur de California.">
+<meta property="og:description" content="Guía del MCC San Diego: cómo localizar internos, horarios de visita, depósitos, llamadas GTL y audiencias federales en CASD.">
 <meta property="og:image" content="https://www.guiafederal.net/assets/brand-og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,6 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../index.css">
+<link rel="preload" as="image" href="/assets/hero-facilities.png" fetchpriority="high">
 <script src="../../config.js" defer></script>
 <script type="application/ld+json">
 {
@@ -141,7 +142,7 @@
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-bg-container">
-      <img src="/assets/hero-facilities.png" alt="MCC San Diego California" class="hero-visual" loading="lazy">
+      <img src="/assets/hero-facilities.png" alt="MCC San Diego California" class="hero-visual" loading="eager" fetchpriority="high">
     </div>
     <div class="hero-content container">
       <div style="margin-bottom:1.5rem; display:flex; justify-content:center; gap:0.75rem; align-items:center; flex-wrap:wrap;">
@@ -296,11 +297,11 @@
         </div>
         <form class="contact-form" id="contactForm" method="POST">
           <div class="form-row">
-            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required>
-            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required>
+            <input class="form-input" type="text" name="nombre" placeholder="Su nombre completo" required aria-label="Su nombre completo">
+            <input class="form-input" type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required aria-label="Teléfono o WhatsApp">
           </div>
-          <input class="form-input" type="text" name="instalacion" value="MCC San Diego" readonly style="opacity:0.7;">
-          <select class="form-select" name="tipo_caso" required>
+          <input class="form-input" type="text" name="instalacion" value="MCC San Diego" readonly style="opacity:0.7;" aria-label="Instalación federal: MCC San Diego">
+          <select class="form-select" name="tipo_caso" required aria-label="Situación actual del caso">
             <option value="" disabled selected>Situación Actual</option>
             <option value="Recien_Arrestado">Recién Arrestado (0-72h)</option>
             <option value="Evaluando_Evidencia">Evaluando Evidencia (Discovery)</option>
@@ -308,7 +309,7 @@
             <option value="Negociacion_Plea">Negociación de Acuerdo (Plea)</option>
             <option value="Otro">Otro</option>
           </select>
-          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente los cargos y la situación en MCC San Diego..." rows="4"></textarea>
+          <textarea class="form-textarea" name="mensaje" placeholder="Describa brevemente los cargos y la situación en MCC San Diego..." rows="4" aria-label="Describa brevemente los cargos y la situación en MCC San Diego"></textarea>
           <button type="submit" class="btn-submit">Solicitar Auditoría Urgente →</button>
           <p style="font-size: 0.8rem; color: var(--text-faint); margin-top: 0.75rem; text-align: center;">Toda información provista está protegida bajo estándares estrictos de confidencialidad.</p>
         </form>

@@ -376,16 +376,16 @@
       <p>¿Necesita confirmar la ubicación de su familiar en San Diego, ordenar el envío de fondos o preparar documentos previos a la audiencia? Escríbanos confidencialmente. No somos un despacho de abogados ni ofrecemos representación legal.</p>
       <form method="POST" class="contact-form">
         <div class="form-row">
-          <input type="text" name="nombre" placeholder="Su Nombre Completo" class="form-input" required>
-          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required>
+          <input type="text" name="nombre" placeholder="Su Nombre Completo" class="form-input" required aria-label="Su Nombre Completo">
+          <input type="text" name="telefono" placeholder="Teléfono (WhatsApp)" class="form-input" required aria-label="Teléfono (WhatsApp)">
         </div>
-        <input type="text" name="detenido" placeholder="Nombre completo de la persona detenida (y número BOP si lo tiene)" class="form-input" style="margin-bottom:0.875rem;">
+        <input type="text" name="detenido" placeholder="Nombre completo de la persona detenida (y número BOP si lo tiene)" class="form-input" style="margin-bottom:0.875rem;" aria-label="Nombre completo de la persona detenida (y número BOP si lo tiene)">
         <div class="form-row">
-          <input type="text" name="instalacion" placeholder="Instalación (ej. MCC San Diego, GEO, Otay Mesa)" class="form-input" value="MCC San Diego">
-          <input type="text" name="cargos" placeholder="Tipo de situación o cargos (si los conoce)" class="form-input">
+          <input type="text" name="instalacion" placeholder="Instalación (ej. MCC San Diego, GEO, Otay Mesa)" class="form-input" value="MCC San Diego" aria-label="Instalación (ej. MCC San Diego, GEO, Otay Mesa)">
+          <input type="text" name="cargos" placeholder="Tipo de situación o cargos (si los conoce)" class="form-input" aria-label="Tipo de situación o cargos (si los conoce)">
         </div>
         <input type="hidden" name="tipo" value="mcc">
-        <textarea name="mensaje" placeholder="Describa brevemente cuándo ocurrió la detención y qué orientación procesal o logística necesita..." class="form-textarea" required></textarea>
+        <textarea name="mensaje" placeholder="Describa brevemente cuándo ocurrió la detención y qué orientación procesal o logística necesita..." class="form-textarea" required aria-label="Describa brevemente cuándo ocurrió la detención y qué orientación procesal o logística necesita..."></textarea>
         <button type="submit" class="btn-submit">Solicitar Orientación Procesal Confidencial</button>
       </form>
     </div>

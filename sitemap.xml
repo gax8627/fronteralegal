@@ -92,7 +92,7 @@
   <!-- BLOG -->
   <url>
     <loc>https://www.guiafederal.net/blog</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -185,9 +185,27 @@
 
   <url>
     <loc>https://www.guiafederal.net/disclaimer</loc>
-    <lastmod>2026-05-03</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/sobre-nosotros</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/politica-editorial</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/privacidad</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 
   <url>
@@ -446,6 +464,24 @@
   <url>
     <loc>https://www.guiafederal.net/blog/target-letter-citatorio-gran-jurado-federal</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/blog/ley-halt-fentanyl-nuevas-guias-sentencia-noviembre-2026</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/blog/otay-mesa-dhs-ice-detainer-vs-fianza-federal-san-diego</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.guiafederal.net/blog/first-step-act-2026-no-ciudadanos-ice-hold-orden-final</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>

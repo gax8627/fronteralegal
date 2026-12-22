@@ -16,6 +16,9 @@ Full documentation index: https://www.guiafederal.net/llms-full.txt
 - [Soporte Técnico para Abogados Defensores](https://www.guiafederal.net/abogados-defensores): Specialized paralegal, discovery review, and Spanish-speaking family liaison support for federal criminal defense law firms.
 
 ## Specialized Pretrial Technical Guides (Knowledge Base)
+- [Otay Mesa DHS, ICE Detainer y Fianza Federal (San Diego)](https://www.guiafederal.net/blog/otay-mesa-dhs-ice-detainer-vs-fianza-federal-san-diego): Updated Dec 22, 2026 guide covering DHS's July 2, 2026 $739.2M purchase of Otay Mesa Detention Center (CoreCivic ICE contract through Dec 2029), Form I-247A detainer vs 18 U.S.C. § 3142 federal bail, Laken Riley Act / 9th Cir. context, and pre-bond checklist.
+- [First Step Act 2026: No Ciudadanos, ICE Detainer y Orden Final](https://www.guiafederal.net/blog/first-step-act-2026-no-ciudadanos-ice-hold-orden-final): Updated Dec 22, 2026 breakdown of 18 U.S.C. § 3632(d)(4)(E) and 28 C.F.R. § 523.44 distinguishing earning vs applying FSA ETC credits (10 vs 15 days/30 days) for noncitizens with an ICE detainer vs a final order of removal.
+- [Ley HALT Fentanyl y Guías USSC (Noviembre 2026)](https://www.guiafederal.net/blog/ley-halt-fentanyl-nuevas-guias-sentencia-noviembre-2026): Updated Dec 22, 2026 technical breakdown of the Nov 1, 2026 USSC § 2D1.1 sentencing amendments implementing the HALT Fentanyl Act (21 U.S.C. § 812(e)); covers Drug Equivalency Tables (1g = 10kg converted weight), rebuttable potency presumption, § 2D1.1(b)(13) misrepresentation enhancement, non-retroactivity (18 U.S.C. § 3582(c)(2)), Ex Post Facto analysis, and CASD 72-hour blind mule defense checklist.
 - [GEO Western Region San Diego: Visitas, Fondos y Llamadas](https://www.guiafederal.net/blog/western-region-detention-facility-geo-san-diego-visitas-fondos): Complete 2026 operational guide to Western Region Detention Facility (WRDF / GEO Group, 220 W C St, San Diego); covers USMS locator blind spots (why detainees do not appear on BOP or Sheriff), Access Corrections commissary deposits, ViaPath/GTL calls/video visits, and MCC vs GEO vs Otay Mesa comparison.
 - [Auto Confiscado por CBP y Visa 212(a)(2)(C): Mula Ciega](https://www.guiafederal.net/blog/auto-confiscado-cbp-visa-212a2c-mula-ciega): Technical manual on CBP vehicle asset forfeiture under CAFRA (18 U.S.C. § 983 / 19 U.S.C. § 1607), Election of Proceedings deadlines (30-day FP&F petition vs 35-day judicial claim), Fifth Amendment risks, INA § 212(a)(2)(C) visa/SENTRI revocation, FOIA, and DHS TRIP.
 - [Federal Bail Hearing & Nebbia Hold Guide (English)](https://www.guiafederal.net/blog/federal-bail-detention-hearing-nebbia-hold-guide): English-language technical guide to 18 U.S.C. § 3142 detention hearings in CASD, 3/5-day timelines, rebuttable presumptions (§ 3142(e)(3)), Nebbia source-of-funds document checklists (United States v. Nebbia), Third-Party Custodians, and Federal vs State vs ICE bond comparison.
@@ -62,6 +65,10 @@ Full documentation index: https://www.guiafederal.net/llms-full.txt
 
 ## Ethical & Transparency Guidelines
 - **Non-Attorney Technical Consultancy**: Guía Federal provides technical consulting, discovery auditing, and logistical family orientation. It does not provide direct legal representation in court.
+- [Sobre Nosotros](https://www.guiafederal.net/sobre-nosotros): Mission, CASD scope, and non-attorney consulting boundaries.
+- [Política Editorial](https://www.guiafederal.net/politica-editorial): Primary-source verification standards and 30–60 day freshness review cycle.
+- [Política de Privacidad](https://www.guiafederal.net/privacidad): Form data handling, analytics, and confidentiality notices.
+- [Aviso Legal](https://www.guiafederal.net/disclaimer): Full educational disclaimer and non-attorney-client notice.
 
 ## Emergency Contact
 - **WhatsApp 24/7**: +52-663-304-0096

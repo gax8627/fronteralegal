@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Guía FSA: Auditoría Técnica de Créditos ETC | Guía Federal</title>
-<meta name="description" content="Guía técnica sobre los créditos del First Step Act (FSA). Aprenda cómo ganar días de crédito ETC y reducir su tiempo en custodia federal. Auditoría de SENTRY y PSR.">
+<meta name="description" content="Guía técnica First Step Act (FSA): cómo ganar créditos ETC, auditar SENTRY y PSR y reducir su tiempo en custodia federal.">
 <meta property="og:title" content="Guía FSA: Cómo ganar créditos de tiempo y salir antes | Guía Federal">
-<meta property="og:description" content="Todo lo que necesita saber sobre los créditos FSA: quién califica, cuánto gana y cómo auditamos el sistema SENTRY del BOP para asegurar cada día de libertad.">
+<meta property="og:description" content="Guía técnica First Step Act (FSA): cómo ganar créditos ETC, auditar SENTRY y PSR y reducir su tiempo en custodia federal.">
 <meta property="og:image" content="https://www.guiafederal.net/assets/brand-og.png">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary_large_image">
@@ -30,12 +30,11 @@
   ]
 }
 </script>
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Cómo Obtener Créditos FSA (First Step Act)",
-  "description": "Guía paso a paso para que un interno federal obtenga créditos de tiempo ganado (ETC) bajo la First Step Act.",
+  "description": "Guía técnica First Step Act (FSA): cómo ganar créditos ETC, auditar SENTRY y PSR y reducir su tiempo en custodia federal.",
   "step": [
     {
       "@type": "HowToStep",
@@ -53,8 +52,7 @@
       "text": "El BOP acredita 10 o 15 días de ETC por cada 30 días de participación exitosa, dependiendo del nivel de riesgo."
     }
   ]
-}
-</script>
+}</script>
 <!-- Global site tag (gtag.js) - Google Analytics Placeholder -->
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PHVX56HM"></script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7DZMMY9WJS"></script>
@@ -156,18 +154,18 @@
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:1.25rem;">
           <div>
             <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">Sentencia Impuesta (Meses):</label>
-            <input type="number" id="pub-fsa-sentence" value="60" min="6" max="360" oninput="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <input type="number" id="pub-fsa-sentence" value="60" min="6" max="360" oninput="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Pub fsa sentence">
           </div>
           <div>
             <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">Nivel Riesgo PATTERN:</label>
-            <select id="pub-fsa-risk" onchange="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <select id="pub-fsa-risk" onchange="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Pub fsa risk">
               <option value="15">Mínimo / Bajo (15 días / 30 días)</option>
               <option value="10">Medio / Alto (10 días / 30 días)</option>
             </select>
           </div>
           <div>
             <label style="display:block; font-size:0.85rem; font-weight:600; margin-bottom:0.4rem; color:var(--text);">Elegibilidad RDAP:</label>
-            <select id="pub-fsa-rdap" onchange="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;">
+            <select id="pub-fsa-rdap" onchange="runPublicFsaCalc()" style="width:100%; padding:0.75rem; border-radius:8px; border:1px solid var(--border-hi); background:var(--surface); color:var(--text); font-weight:600;" aria-label="Pub fsa rdap">
               <option value="0">No aplica / Sin RDAP</option>
               <option value="12">Sí (Hasta 12 meses — Sentencia 37+m)</option>
               <option value="9">Sí (Hasta 9 meses — Sentencia 31-36m)</option>
@@ -362,19 +360,19 @@
           <h3 style="font-size:1.25rem;margin-bottom:1.5rem;">Solicitar Auditoría FSA</h3>
           <form class="contact-form" method="POST" id="contactForm" onsubmit="handleFormSubmit(event)">
             <div class="form-row">
-              <input type="text" name="nombre" placeholder="Nombre completo" required class="form-input">
-              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input">
+              <input type="text" name="nombre" placeholder="Nombre completo" required class="form-input" aria-label="Nombre completo">
+              <input type="tel" name="telefono" placeholder="Teléfono / WhatsApp" required class="form-input" aria-label="Teléfono / WhatsApp">
             </div>
             <div class="form-row">
-              <input type="text" name="instalacion" placeholder="Instalación BOP (ej. USP Victorville)" class="form-input">
-              <select name="tipo" class="form-input form-select">
+              <input type="text" name="instalacion" placeholder="Instalación BOP (ej. USP Victorville)" class="form-input" aria-label="Instalación BOP (ej. USP Victorville)">
+              <select name="tipo" class="form-input form-select" aria-label="Tipo">
                 <option value="FSA">Créditos FSA (First Step Act)</option>
                 <option value="RDAP">Programa RDAP</option>
                 <option value="Administrativo">Remedio Administrativo</option>
                 <option value="Otro">Otro</option>
               </select>
             </div>
-            <textarea name="mensaje" placeholder="Número de registro BOP, fecha de sentencia, tiempo restante..." class="form-textarea"></textarea>
+            <textarea name="mensaje" placeholder="Número de registro BOP, fecha de sentencia, tiempo restante..." class="form-textarea" aria-label="Número de registro BOP, fecha de sentencia, tiempo restante..."></textarea>
             <button type="submit" class="btn-submit">Enviar Auditoría →</button>
           </form>
         </div>
