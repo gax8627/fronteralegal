@@ -1,14 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /admin.html
-Disallow: /firestore.rules
-Disallow: /gsc-*.csv
-Disallow: /gcloud_credentials.json
-Disallow: /collect_traffic_data.py
-Disallow: /query_google_data.py
-Disallow: /publish_to_meta.py
-Disallow: /git-push.command
-Disallow: /.env
 
 Sitemap: https://www.guiafederal.net/sitemap.xml
 
