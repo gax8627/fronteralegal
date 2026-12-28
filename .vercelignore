@@ -8,10 +8,16 @@ BLOG-AUDIT-*.md
 LAUNCH-CHECKLIST.md
 !llms.txt
 
-# Internal files
+# Internal files & secrets (never deploy)
+.env
+.env.*
+*.env
+*.rules
+*.csv
 *.docx
 *.py
 *.command
+traffic_data.json
 gcloud_credentials.json
 *credentials*.json
 *.key

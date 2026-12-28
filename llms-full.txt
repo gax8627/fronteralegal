@@ -1,97 +1,78 @@
-# Guía Federal: Full Technical Knowledge Base & Pre-Trial Legal Strategy Repository
+# Guía Federal — Complete Knowledge Base & Federal Pre-Trial Reference (2026)
 
-> Comprehensive operational, jurisdictional, and procedural guidance for federal criminal pre-trial proceedings in the Southern District of California (CASD) and the United States Court of Appeals for the Ninth Circuit.
+> Last Updated: 2026-12-28
+> Educational & non-attorney technical orientation for Latino families navigating the U.S. federal pre-trial system, 18 U.S.C. § 3142 bail hearings, border arrests, and federal detention facilities (primary focus: Southern District of California / CASD, 9th Circuit).
+> Contact: WhatsApp / Phone +52-663-304-0096 | Email: info@guiafederal.net
+> Website: https://www.guiafederal.net | Manifest: https://www.guiafederal.net/llms.txt
 
-Website: https://www.guiafederal.net
-Emergency WhatsApp 24/7: +52-663-304-0096
-Jurisdiction: U.S. District Court for the Southern District of California (San Diego & Imperial Counties)
-Pretrial Holding Facilities: MCC San Diego (808 Union St) & Otay Mesa Detention Center (CoreCivic)
-
----
-
-## 1. Jurisdictional & Institutional Framework (CASD & 9th Circuit)
-- **Southern District of California (CASD):** Encompasses San Diego and Imperial Counties, handling the highest volume of federal border prosecutions in the nation originating from the San Ysidro, Otay Mesa, and Tecate Ports of Entry.
-- **Law Enforcement Entities:** Customs and Border Protection (CBP Office of Field Operations), Homeland Security Investigations (HSI / BEST Task Force), and Drug Enforcement Administration (DEA).
-- **Prosecution & Defense:** U.S. Attorney's Office for the Southern District of California (AUSA); Federal Defenders of San Diego, Inc. (FDSD) and Criminal Justice Act (CJA) Panel Attorneys appointed under 18 U.S.C. § 3006A.
-- **Federal Courts:** Edward J. Schwartz U.S. Courthouse and James M. Carter & Judith N. Keep U.S. Courthouse, Downtown San Diego.
+## Important Ethical & Scope Boundary
+Guía Federal is **not a law firm**, does not provide legal advice, does not draft or file court motions, and communications do **not** create an attorney-client privilege. We provide educational guides, document-organization frameworks, and logistical orientation for families working alongside a licensed federal criminal defense attorney (CJA, FDSD, or private counsel). Our full end-to-end pretrial consulting engagement (**Acompañamiento Integral Pretrial**) is transparently priced at **$3,500–$5,000 USD**.
 
 ---
 
-## 2. The First 72 Hours Post-Arrest Protocol
-1. **Garita / Port of Entry (0–12 Hours):** Secondary inspection ("El Cuartito"), initial seizure, inventory, and vehicle impoundment under 19 U.S.C. § 1595a. Suspects must invoke Fifth Amendment right to remain silent and request legal counsel.
-2. **Transfer to U.S. Marshals Service (12–24 Hours):** Transfer from CBP custody to USMS 9th District. Inmate intake and booking at Metropolitan Correctional Center (MCC San Diego) or Otay Mesa Detention Center.
-3. **Pretrial Services Officer (PSO) Interview (24–36 Hours):** Interview under 18 U.S.C. § 3154. The defendant must verify community ties, local family residence, and legitimate employment history without disclosing offense facts or discussing charges.
-4. **Initial Appearance & Detention Hearing (FRCP Rule 5 & 18 U.S.C. § 3142):** Arraignment before a Federal Magistrate Judge. Assessment of flight risk and danger to community under 18 U.S.C. § 3142(g).
+## 1. Core Procedural Pillars & Services
+- **Homepage**: https://www.guiafederal.net
+- **Primeras 72 Horas (Arrestado Federal)**: https://www.guiafederal.net/arrestado-federal
+- **English Federal Pre-Trial Guide**: https://www.guiafederal.net/federal-pretrial-guide
+- **Audiencia de Detención y Fianza (18 U.S.C. § 3142)**: https://www.guiafederal.net/audiencia-detencion
+- **Encuentra a tu Familiar Detenido**: https://www.guiafederal.net/encuentra-familiar
+- **Acompañamiento Integral Pretrial**: https://www.guiafederal.net/servicio-integral
+- **Segunda Opinión Técnica**: https://www.guiafederal.net/segunda-opinion
+- **Soporte Logístico para Abogados Defensores**: https://www.guiafederal.net/abogados-defensores
+- **Directorio de Instalaciones Federales**: https://www.guiafederal.net/facilities
+- **Archivo Completo de Guías / Blog**: https://www.guiafederal.net/blog
 
 ---
 
-## 3. Bail & Pre-Trial Release Mechanics (18 U.S.C. § 3142)
-- **Prohibition of Commercial Bail Bonds:** Commercial 10% bail bondsmen are strictly prohibited in federal courts.
-- **Release Mechanisms:**
-  - Personal Recognizance (PR Bond).
-  - Unsecured Appearance Bond.
-  - Signature Bond co-signed by financially solvent U.S. citizens or Lawful Permanent Residents (Sureties / Fiadores).
-  - Corporate Surety or Property Bond secured by a Deed of Trust on unencumbered real property.
-- **Rebutting the Statutory Presumption (§ 3142(e)(3)):**
-  - In drug importation cases involving 10+ year maximums (21 U.S.C. §§ 952/960), the law presumes detention.
-  - Under *United States v. Motamedi*, 767 F.2d 1403 (9th Cir. 1985), the burden of persuasion remains on the government; the weight of the evidence is the least important factor.
-  - Pre-trial release packages require reliable third-party custodians, GPS location monitoring, and surrender of Mexican/U.S. travel documents.
+## 2. Priority Clusters & Oct–Dec 2026 Flagship Guides
+
+### A. Mula Ciega (Blind Mule) & Border Arrests (San Ysidro / Otay Mesa)
+- https://www.guiafederal.net/blog/mula-ciega-federal — Core guide to unknowing courier cases in CASD and preserving defense evidence.
+- https://www.guiafederal.net/blog/casos-mula-ciega-ejemplos — Real-world patterns, "knowingly" statutory requirement (21 U.S.C. § 841 / § 952).
+- https://www.guiafederal.net/blog/defensa-mula-ciega-corte-federal — Burden of proof, mens rea, and deliberate ignorance (*Jewell*) instructions.
+- https://www.guiafederal.net/blog/defensa-falta-de-conocimiento-mula-ciega — Documenting lack of knowledge (receipts, repair shops, GPS, video).
+- https://www.guiafederal.net/blog/mula-ciega-airtags-gps-garita-san-diego — Digital forensics checklist for AirTags, SmartTags, and GPS trackers.
+- https://www.guiafederal.net/blog/auto-confiscado-cbp-visa-212a2c-mula-ciega — CBP vehicle forfeiture (CAFRA 18 U.S.C. § 983 / 19 U.S.C. § 1607, 30-day FP&F vs 35-day judicial claim), INA § 212(a)(2)(C), FOIA, and DHS TRIP.
+
+### B. Federal Bail, Detention Hearings & Nebbia Holds
+- https://www.guiafederal.net/blog/federal-bail-detention-hearing-nebbia-hold-guide — English guide to 18 U.S.C. § 3142, 3/5-day timelines, rebuttable presumptions (§ 3142(e)(3)), *United States v. Nebbia* source-of-funds review, and Third-Party Custodians.
+- https://www.guiafederal.net/blog/fianza-corte-federal-san-diego — Spanish CASD bail guide clarifying that **commercial 10% bail bondsmen do NOT operate in federal court** (signature bonds, cash, or property collateral + Nebbia review).
+- https://www.guiafederal.net/blog/audiencia-detencion-fianza-federal-san-diego — Preparing community ties documentation for § 3142 detention hearings.
+- https://www.guiafederal.net/blog/otay-mesa-dhs-ice-detainer-vs-fianza-federal-san-diego — DHS July 2, 2026 purchase of Otay Mesa Detention Center ($739.2M public record), Form I-247A detainer vs federal bail, 10-day § 3142(d) hold, and Failure-to-Appear risks.
+
+### C. Sentencing, HALT Fentanyl Act & First Step Act (2026)
+- https://www.guiafederal.net/blog/ley-halt-fentanyl-nuevas-guias-sentencia-noviembre-2026 — Nov 1, 2026 USSC § 2D1.1 sentencing amendments implementing the HALT Fentanyl Act (21 U.S.C. § 812(e)), drug equivalency, non-retroactivity (18 U.S.C. § 3582(c)(2)), and Ex Post Facto overview.
+- https://www.guiafederal.net/blog/first-step-act-2026-no-ciudadanos-ice-hold-orden-final — 18 U.S.C. § 3632(d)(4)(E) and 28 C.F.R. § 523.44: earning vs applying FSA Earned Time Credits for noncitizens with an ICE detainer vs final removal order.
+- https://www.guiafederal.net/blog/auditar-informe-presentencia-psr-objeciones-regla-32 — Pre-Sentence Investigation Report (PSR) checklist and Fed. R. Crim. P. 32 objection deadlines.
+- https://www.guiafederal.net/blog/programa-fast-track-corte-federal-san-diego-casd — Early Disposition (Fast-Track) program overview in CASD.
+
+### D. Border Searches, Checkpoints, Pre-Indictment & Wiretaps
+- https://www.guiafederal.net/blog/cbp-revision-celular-garita-whatsapp-derechos — *United States v. Cano* (9th Cir.) limits on border device searches and 18 U.S.C. § 1519 obstruction risks.
+- https://www.guiafederal.net/blog/retenes-patrulla-fronteriza-i8-pine-valley-derechos — Interior I-8/I-5 checkpoints (*United States v. Martinez-Fuerte*, *Rodriguez v. United States*).
+- https://www.guiafederal.net/blog/contrabando-dinero-efectivo-salida-garita-5332 — Outbound currency reporting (FinCEN Form 105, $10,000 statutory threshold, 31 U.S.C. § 5332, CAFRA administrative petitions).
+- https://www.guiafederal.net/blog/target-letter-citatorio-gran-jurado-federal — Target vs Subject vs Witness (DOJ Justice Manual § 9-11.151), Grand Jury subpoenas, and proffer risks.
+- https://www.guiafederal.net/blog/anular-intervencion-telefonica-title-iii-corte-federal — Reviewing Title III federal wiretap authorization records.
+- https://www.guiafederal.net/blog/contrabando-personas-8-usc-1324-defensa-fianza-san-diego — 8 U.S.C. § 1324 charges, Rule 15 material witness depositions, and bail considerations.
 
 ---
 
-## 4. Digital Forensics, Cell Phone Searches & The Cano Doctrine
-- **Landmark Precedent:** *United States v. Cano*, 934 F.3d 1002 (9th Cir. 2019).
-  - The border search exception of the Fourth Amendment does NOT authorize CBP to search electronic devices for general evidence of border crimes or drug smuggling.
-  - Device searches at ports of entry are strictly limited to searching for *digital contraband* (e.g., CSAM) stored physically on the phone.
-  - Extractions of WhatsApp, call logs, Signal, or photos without a Rule 41 federal search warrant supported by probable cause violate the Fourth Amendment and are subject to suppression under Fed. R. Crim. P. 12(b)(3)(C).
-- **Obstruction of Justice (18 U.S.C. § 1519):** Deleting messages, exiting groups, or triggering remote wipes while awaiting border inspection constitutes federal destruction of evidence, carrying up to 20 years in prison.
-- **Biometrics vs. PINs:** Under *United States v. Payne*, 101 F.4th 713 (9th Cir. 2024), compelled biometric unlocking is non-testimonial, but alphanumeric PINs and passcodes remain privileged under the Fifth Amendment.
-- **Full Guide:** https://www.guiafederal.net/blog/cbp-revision-celular-garita-whatsapp-derechos
+## 3. Verified Detention Facility Reference Contacts
+- **MCC San Diego (CASD)**: 808 Union St, San Diego, CA 92101 | (619) 232-4311 — https://www.guiafederal.net/facilities/ca/mcc-san-diego
+- **Western Region Detention Facility (GEO)**: 220 West C St, San Diego, CA 92101 | (619) 232-9221 — https://www.guiafederal.net/blog/western-region-detention-facility-geo-san-diego-visitas-fondos
+- **Otay Mesa Detention Center**: 7488 Calzada de la Fuente, San Diego, CA 92154 | (619) 661-9119 — https://www.guiafederal.net/blog/visitas-otay-mesa-detention-center
+- **FDC Miami (SDFL)**: (305) 577-0317 — https://www.guiafederal.net/facilities/fl/fdc-miami
+- **FDC Houston (SDTX)**: (713) 229-4200 — https://www.guiafederal.net/facilities/tx/fdc-houston
+- **MDC Los Angeles**: https://www.guiafederal.net/facilities/ca/mdc-los-angeles
+- **FDC Philadelphia**: https://www.guiafederal.net/facilities/pa/fdc-philadelphia
+- **MDC Brooklyn**: https://www.guiafederal.net/facilities/ny/mdc-brooklyn
+- **USP Coleman (FL)**: https://www.guiafederal.net/facilities/fl/coleman-usp
+- **FCI Fort Dix (NJ)**: https://www.guiafederal.net/facilities/nj/fort-dix-fci
+- **FCI Seagoville (TX)**: https://www.guiafederal.net/facilities/tx/seagoville-fci
 
 ---
 
-## 5. Defense of Unknowing Couriers ("Mula Ciega" / Lack of Mens Rea)
-- **Burden of Proof:** The prosecution bears the sole burden of proving *actual knowledge* beyond a reasonable doubt under 21 U.S.C. §§ 841, 952.
-- **Deliberate Ignorance (*United States v. Jewell*, 532 F.2d 697):** A prosecution jury instruction; defense attorneys actively move to exclude the *Jewell* instruction by demonstrating normal crossing habits, lack of suspicious payments, and absence of red flags.
-- **Digital & Physical Forensics under Rule 16:** Defense subpoenas to Apple/Samsung for rogue AirTag / SmartTag BLE pings, vehicle telematics, mechanic repair records, and CBP secondary video footage.
-
----
-
-## 6. Safety Valve & Sentencing Mitigation (18 U.S.C. § 3553(f))
-- Post-*Pulsifer v. United States*, 144 S. Ct. 718 (2024), any single disqualifying criminal history condition (§ 3553(f)(1)(A), (B), or (C)) bars safety valve relief.
-- Eligible non-violent couriers who provide a truthful debriefing (§ 3553(f)(5)) may bypass statutory mandatory minimums and receive a 2-level guideline reduction under USSG § 2D1.1(b)(18).
-
----
-
-## 7. Alien Smuggling & Transportation Defense (8 U.S.C. § 1324)
-- **Statutory Framework:** Four primary offenses under 8 U.S.C. § 1324: bringing in aliens, transporting, harboring/concealing, and conspiracy.
-- **Sentencing Enhancements:** Adding "Commercial Advantage or Private Financial Gain" (§ 1324(a)(1)(B)(i)) increases the statutory maximum from 5 to 10 years per alien; concealing aliens in trunks, bumpers, or gas tanks triggers USSG § 2L1.1 enhancements for substantial risk of death or serious bodily injury (up to 20 years).
-- **Pre-Trial Bail Strategy (18 U.S.C. § 3142):** Unlike Title 21 drug cases, 8 U.S.C. § 1324 does NOT carry a statutory presumption of detention. The defense overcomes the flight risk assumption by presenting solvent U.S. citizen or LPR sureties with verifiable employment (W-2s), local California residence, and GPS ankle monitoring.
-- **Technical Defenses:** Lack of knowledge (*mens rea*) in casual ride-sharing ("raite") situations; duress and coercion by cartels; and lack of direct facilitation under *United States v. Chavez-Palacios*, 30 F.3d 1290 (9th Cir. 1994).
-- **Full Guide:** https://www.guiafederal.net/blog/contrabando-personas-8-usc-1324-defensa-fianza-san-diego
-
----
-
-## 8. Interior Highway Checkpoints & Fourth Amendment Rights (I-8 & I-5)
-- **Constitutional Boundary:** Unlike international border ports of entry where the Border Search Exception applies without suspicion, inland highway checkpoints (I-8 Pine Valley at Mile 41 and I-5 San Clemente at Mile 65) operate under full Fourth Amendment protections limited only by *United States v. Martinez-Fuerte*, 428 U.S. 543 (1976).
-- **Scope of Inspection:** Border Patrol agents may only conduct brief, non-intrusive stops to determine immigration status (typically 15–30 seconds). They have NO legal authority to open vehicle trunks, search glove compartments, or examine closed luggage without a warrant, consent, or individualized probable cause (*United States v. Ortiz*, 422 U.S. 891).
-- **Canine (K-9) Inspections & Unconstitutional Delays:** Under *Rodriguez v. United States*, 575 U.S. 348 (2015), prolonging a checkpoint stop beyond the time required to complete the immigration inquiry to await a K-9 dog violates the Fourth Amendment.
-- **Rule 12(b)(3)(C) Motion to Suppress:** Defense counsel obtains checkpoint CCTV camera footage, CAD logs, and K-9 training certification records (subpoenas under Rule 17 per *Florida v. Harris*) to expose lack of probable cause or handler cueing, triggering evidence exclusion.
-- **Full Guide:** https://www.guiafederal.net/blog/retenes-patrulla-fronteriza-i8-pine-valley-derechos
-
----
-
-## 9. Outbound Currency Interdiction & Bulk Cash Smuggling (31 U.S.C. § 5332)
-- **Legal Threshold:** Carrying more than $10,000 USD in currency or monetary instruments across the border into Mexico is 100% legal; what federal law prohibits is failing to report it via FinCEN Form 105 or intentionally concealing it.
-- **Statutory Distinction:**
-  - *Administrative Reporting Omission (31 U.S.C. § 5316):* Failure to report due to negligence or ignorance, subject to civil administrative forfeiture with potential mitigation.
-  - *Bulk Cash Smuggling Felony (31 U.S.C. § 5332):* Willful evasion of the reporting requirement accompanied by intentional concealment (secret compartments, body wraps, luggage alteration), carrying up to 5 years in federal prison and mandatory 100% forfeiture.
-- **CAFRA 30-Day Deadline (18 U.S.C. § 983):** Once CBP issues the Notice of Seizure, claimants have exactly 30 calendar days to file a Verified Judicial Claim or an Administrative Petition for Remission. Failure to file forfeits the currency by default.
-- **Dual-Track Defense:** Securing clean IRS tax returns, Mexican SAT records, bank withdrawal slips, and notarized property deeds to recover the seized funds while insulating the claimant from federal money laundering or smuggling indictments.
-- **Full Guide:** https://www.guiafederal.net/blog/contrabando-dinero-efectivo-salida-garita-5332
-
----
-
-## 10. Ethical Boundaries
-Guía Federal provides non-attorney technical consulting, Rule 16 discovery auditing, and logistical family orientation. It does not provide formal legal representation in court.
-
+## 4. Trust & Editorial Policies
+- [Sobre Nosotros](https://www.guiafederal.net/sobre-nosotros)
+- [Política Editorial](https://www.guiafederal.net/politica-editorial)
+- [Política de Privacidad](https://www.guiafederal.net/privacidad)
+- [Aviso Legal / Disclaimer](https://www.guiafederal.net/disclaimer)

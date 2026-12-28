@@ -58,19 +58,26 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Programmatic, sequential dynamic script loader for Firebase CDNs (to maintain 100/100 page speed)
-function loadFirebaseSDKs(callback) {
-  if (typeof firebase !== 'undefined') {
+function loadFirebaseSDKs(callback, onError) {
+  if (typeof firebase !== 'undefined' && typeof firebase.firestore === 'function') {
     callback();
     return;
   }
+  const fail = (err) => {
+    console.error('Firebase SDK load error:', err);
+    if (typeof onError === 'function') onError(err);
+  };
   const appScript = document.createElement('script');
   appScript.src = "https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js";
+  appScript.onerror = fail;
   appScript.onload = () => {
     const dbScript = document.createElement('script');
     dbScript.src = "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js";
+    dbScript.onerror = fail;
     dbScript.onload = () => {
       const authScript = document.createElement('script');
       authScript.src = "https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js";
+      authScript.onerror = fail;
       authScript.onload = callback;
       document.head.appendChild(authScript);
     };
@@ -92,55 +99,79 @@ function initFirebase() {
 // FORM SUBMISSION — Web3Forms email + Firebase CRM (parallel)
 // ═══════════════════════════════════════════════════════════
 
-function handleFormSubmit(event) {
+async function handleFormSubmit(event) {
   event.preventDefault();
   const form = event.target;
-  const data = new FormData(form);
+  const submitBtn = form.querySelector('button[type="submit"]');
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.dataset.origText = submitBtn.textContent;
+    submitBtn.textContent = 'Enviando...';
+  }
 
+  const data = new FormData(form);
   const leadData = {
-    nombre:      data.get('nombre')      || '',
-    telefono:    data.get('telefono')     || '',
-    detenido:    data.get('detenido')     || '',
-    instalacion: data.get('instalacion')  || '',
-    tipo:        data.get('tipo')         || '',
-    mensaje:     data.get('mensaje')      || '',
-    cargos:      data.get('cargos')       || '',
+    nombre:      String(data.get('nombre')      || '').trim(),
+    telefono:    String(data.get('telefono')    || '').trim(),
+    detenido:    String(data.get('detenido')    || '').trim(),
+    instalacion: String(data.get('instalacion') || '').trim(),
+    tipo:        String(data.get('tipo')        || '').trim(),
+    mensaje:     String(data.get('mensaje')     || '').trim(),
+    cargos:      String(data.get('cargos')      || '').trim(),
     pagina:      window.location.pathname
   };
 
-  // 1. Send email to info@guiafederal.net via Web3Forms
-  sendEmailNotification(leadData);
+  if (!leadData.nombre || !leadData.telefono) {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = submitBtn.dataset.origText || 'Enviar';
+    }
+    showFormError(form, 'Por favor ingrese su nombre y teléfono o WhatsApp.', leadData);
+    return;
+  }
 
-  // 2. Save to Firebase CRM (parallel, non-blocking)
-  saveToFirebaseCRM(leadData);
+  // Send Web3Forms email + save to Firebase CRM in parallel and WAIT for outcomes
+  const [emailOk, crmOk] = await Promise.all([
+    sendEmailNotification(leadData),
+    saveToFirebaseCRM(leadData)
+  ]);
 
-  // 3. Show success state immediately
-  showFormSuccess(form);
+  if (emailOk || crmOk) {
+    showFormSuccess(form, leadData);
+  } else {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = submitBtn.dataset.origText || 'Reintentar';
+    }
+    showFormError(form, 'No pudimos registrar su solicitud automáticamente. Escríbanos directo por WhatsApp para atención inmediata.', leadData);
+  }
 }
 
-// Email delivery via Web3Forms → info@guiafederal.net
+// Email delivery via Web3Forms → info@guiafederal.net (returns boolean)
 function sendEmailNotification(leadData) {
   const payload = {
     access_key: nexConfig.web3formsKey,
     subject: `🚨 Nueva Consulta — ${leadData.tipo || 'General'} | Guía Federal`,
     from_name: leadData.nombre || 'Visitante Web',
-    // Fields with readable labels for the email body
     'Nombre': leadData.nombre,
     'Teléfono / WhatsApp': leadData.telefono,
     'Persona Detenida': leadData.detenido,
     'Instalación': leadData.instalacion,
     'Tipo de Caso': leadData.tipo,
+    'Fecha Solicitada': leadData.fecha || '',
+    'Hora Solicitada': leadData.hora || '',
+    'Canal Preferido': leadData.canal || '',
     'Mensaje': leadData.mensaje,
     'Cargos': leadData.cargos,
     'Página de Origen': window.location.href
   };
 
   // Remove empty optional fields for cleaner email
-  ['Persona Detenida', 'Instalación', 'Cargos'].forEach(key => {
+  ['Persona Detenida', 'Instalación', 'Cargos', 'Fecha Solicitada', 'Hora Solicitada', 'Canal Preferido', 'Mensaje'].forEach(key => {
     if (!payload[key]) delete payload[key];
   });
 
-  fetch('https://api.web3forms.com/submit', {
+  return fetch('https://api.web3forms.com/submit', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
     body: JSON.stringify(payload)
@@ -149,40 +180,72 @@ function sendEmailNotification(leadData) {
   .then(result => {
     if (!result.success) {
       console.warn('Web3Forms delivery warning:', result.message);
-      // If email fails, open WhatsApp as backup
-      waFallback(leadData);
+      return false;
     }
+    return true;
   })
   .catch(err => {
     console.error('Email delivery error:', err);
-    waFallback(leadData);
+    return false;
   });
 }
 
-// Firebase CRM persistence (parallel to email)
+// Firebase CRM persistence (returns Promise<boolean>)
 function saveToFirebaseCRM(leadData) {
   const isFirebaseActive = nexConfig.firebaseConfig && nexConfig.firebaseConfig.apiKey && nexConfig.firebaseConfig.apiKey !== "YOUR_FIREBASE_API_KEY";
-  if (!isFirebaseActive) return;
+  if (!isFirebaseActive) return Promise.resolve(false);
 
-  loadFirebaseSDKs(() => {
-    initFirebase();
-    firestoreDbInstance.collection('leads').add({
-      nombre:      leadData.nombre,
-      telefono:    leadData.telefono,
-      detenido:    leadData.detenido,
-      instalacion: leadData.instalacion,
-      tipo:        leadData.tipo,
-      mensaje:     leadData.mensaje,
-      cargos:      leadData.cargos,
-      pagina:      leadData.pagina,
-      created_at:  firebase.firestore.FieldValue.serverTimestamp(),
-      estado:      'Urgente',
-      // FSA Calculator defaults
-      fsa_sentence: 60,
-      fsa_risk: 15,
-      fsa_rdap: 1
-    }).catch(err => console.error('Firebase CRM save error:', err));
+  return new Promise((resolve) => {
+    const timer = setTimeout(() => {
+      console.warn('Firebase CRM save timed out');
+      resolve(false);
+    }, 8000);
+
+    loadFirebaseSDKs(() => {
+      try {
+        initFirebase();
+        const doc = {
+          nombre:      leadData.nombre      || '',
+          telefono:    leadData.telefono    || '',
+          detenido:    leadData.detenido    || '',
+          instalacion: leadData.instalacion || '',
+          tipo:        leadData.tipo        || '',
+          mensaje:     leadData.mensaje     || '',
+          cargos:      leadData.cargos      || '',
+          fecha_cita:  leadData.fecha       || '',
+          hora_cita:   leadData.hora        || '',
+          canal:       leadData.canal       || '',
+          pagina:      leadData.pagina      || window.location.pathname,
+          created_at:  firebase.firestore.FieldValue.serverTimestamp(),
+          estado:      'Urgente'
+        };
+        firestoreDbInstance.collection('leads').add(doc)
+          .then(() => { clearTimeout(timer); resolve(true); })
+          .catch(err => { clearTimeout(timer); console.error('Firebase CRM save error:', err); resolve(false); });
+      } catch (err) {
+        clearTimeout(timer);
+        console.error('Firebase init/save error:', err);
+        resolve(false);
+      }
+    }, () => {
+      clearTimeout(timer);
+      resolve(false);
+    });
   });
+}
+
+function showFormError(form, message, leadData) {
+  let box = form.querySelector('.form-error-box');
+  if (!box) {
+    box = document.createElement('div');
+    box.className = 'form-error-box';
+    box.style.cssText = 'margin-top:0.85rem; padding:0.85rem 1rem; border-radius:8px; background:rgba(220,38,38,0.1); border:1px solid rgba(220,38,38,0.4); color:var(--text); font-size:0.86rem; line-height:1.5;';
+    form.appendChild(box);
+  }
+  const waUrl = `https://wa.me/${nexConfig.whatsappNumber}?text=${encodeURIComponent(
+    `Hola Guía Federal, intenté enviar el formulario en ${window.location.pathname}.\nNombre: ${leadData.nombre}\nTel: ${leadData.telefono}\nDetalles: ${leadData.mensaje}`
+  )}`;
+  box.innerHTML = `<p style="margin:0 0 0.5rem 0;"><strong>⚠️ ${message}</strong></p><a href="${waUrl}" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:0.55rem 1rem; background:#25D366; color:#fff; border-radius:6px; text-decoration:none; font-weight:700; font-size:0.84rem;">💬 Enviar por WhatsApp Ahora →</a>`;
 }
 
 // WhatsApp fallback — opens chat with pre-filled message
@@ -228,16 +291,21 @@ function waFallback(leadData) {
 }
 
 // Show a success state on the form
-function showFormSuccess(form) {
+function showFormSuccess(form, leadData) {
+  const waText = leadData
+    ? `Hola Guía Federal, acabo de enviar mi consulta desde ${window.location.pathname}.\nNombre: ${leadData.nombre}\nTeléfono: ${leadData.telefono}`
+    : decodeURIComponent(DEFAULT_WA_MSG);
+  const waHref = `https://wa.me/${nexConfig.whatsappNumber}?text=${encodeURIComponent(waText)}`;
   form.innerHTML = `
     <div style="text-align:center; padding: 2rem 1rem; background: var(--bg-alt); border-radius: var(--radius-lg); border: 2px solid var(--accent-hi);">
       <div style="font-size:2.5rem; margin-bottom:0.5rem;">✅</div>
       <h3 style="font-family:'Space Grotesk',sans-serif; margin-bottom:0.5rem;">¡Consulta Recibida!</h3>
-      <p style="color:var(--text-dim); font-size: 0.95rem; margin-bottom: 1.25rem;">Hemos registrado sus datos. Para asegurar su atención inmediata:</p>
+      <p style="color:var(--text-dim); font-size: 0.95rem; margin-bottom: 1.25rem;">Hemos registrado sus datos. Elija el siguiente paso para agilizar su atención:</p>
       <div style="display:flex; flex-direction:column; gap:0.75rem; max-width:320px; margin:0 auto;">
-        <button onclick="openBookingModal()" style="padding:0.85rem 1.25rem; background:var(--accent-hi); color:#fff; border:none; border-radius:8px; font-weight:700; cursor:pointer; font-size:0.9rem;">📅 Seleccionar Día y Hora (Calendario) →</button>
-        <a href="https://wa.me/${nexConfig.whatsappNumber}" target="_blank" rel="noopener" style="padding:0.85rem 1.25rem; background:#25D366; color:#fff; text-decoration:none; border-radius:8px; font-weight:700; font-size:0.9rem; display:inline-block;">💬 Hablar por WhatsApp Ahora →</a>
+        <button type="button" onclick="openBookingModal()" style="padding:0.85rem 1.25rem; background:var(--accent-hi); color:#fff; border:none; border-radius:8px; font-weight:700; cursor:pointer; font-size:0.9rem;">📅 Seleccionar Día y Hora (Calendario) →</button>
+        <a href="${waHref}" target="_blank" rel="noopener noreferrer" style="padding:0.85rem 1.25rem; background:#25D366; color:#fff; text-decoration:none; border-radius:8px; font-weight:700; font-size:0.9rem; display:inline-block;">💬 Hablar por WhatsApp Ahora →</a>
       </div>
+      <p style="font-size:0.74rem; color:var(--text-faint); margin-top:1rem;">Orientación técnica informativa · No sustituye a un abogado defensor.</p>
     </div>`;
 }
 
@@ -407,8 +475,8 @@ function injectBookingModalHTML() {
     <div class="booking-modal">
       <button class="booking-close" onclick="closeBookingModal()" aria-label="Cerrar">✕</button>
       <div class="booking-header">
-        <h3>📅 Agendar Consulta Diagnóstica (15 Min)</h3>
-        <p>Seleccione el día y la hora que mejor se adapte a su familia. Confirmación inmediata.</p>
+        <h3>📅 Agendar Orientación Inicial (15 Min)</h3>
+        <p>Seleccione el día y la hora que mejor se adapte a su familia. Confirmaremos su horario por el canal elegido.</p>
       </div>
 
       <form id="native-booking-form" onsubmit="handleNativeBookingSubmit(event)">
@@ -444,7 +512,7 @@ function injectBookingModalHTML() {
           </div>
           <div>
             <label style="display:block; font-size:0.82rem; font-weight:600; margin-bottom:0.3rem;">Teléfono / WhatsApp:</label>
-            <input type="tel" name="telefono" required placeholder="Ej. +1 (619) 555-0199 o +52 664..." style="width:100%; padding:0.65rem; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:0.9rem;">
+            <input type="tel" name="telefono" required placeholder="Ej. +1 (619) 000-0000 o +52 664..." style="width:100%; padding:0.65rem; border-radius:8px; border:1px solid var(--border); background:var(--bg); color:var(--text); font-size:0.9rem;">
           </div>
           <div>
             <label style="display:block; font-size:0.82rem; font-weight:600; margin-bottom:0.3rem;">Canal Preferido:</label>
@@ -455,8 +523,8 @@ function injectBookingModalHTML() {
           </div>
         </div>
 
-        <button type="submit" class="btn-cta" style="width:100%; margin-top:1.5rem; padding:0.85rem; font-size:0.95rem; font-weight:700;">Confirmar Cita Gratuita →</button>
-        <div class="cta-trust-badge" style="margin-top:0.75rem;">🛡️ +150 Familias Atendidas en San Diego · 100% Confidencial</div>
+        <button type="submit" class="btn-cta" style="width:100%; margin-top:1.5rem; padding:0.85rem; font-size:0.95rem; font-weight:700;">Solicitar Orientación →</button>
+        <div class="cta-trust-badge" style="margin-top:0.75rem;">🛡️ Orientación Técnica Privada · Sin Privilegio Abogado-Cliente</div>
       </form>
       <div id="booking-success-view" style="display:none; text-align:center; padding:1.5rem 0;">
         <div style="font-size:3rem; margin-bottom:0.5rem;">🎉</div>
@@ -497,31 +565,51 @@ function selectBookingSlot(slotStr, btn) {
   btn.classList.add('selected');
 }
 
-function handleNativeBookingSubmit(event) {
+async function handleNativeBookingSubmit(event) {
   event.preventDefault();
   const form = event.target;
+  const submitBtn = form.querySelector('button[type="submit"]');
   const data = new FormData(form);
 
   if (!selectedBookingSlot) {
-    selectedBookingSlot = '01:30 PM';
+    showFormError(form, 'Por favor seleccione un horario antes de confirmar.', {
+      nombre: String(data.get('nombre') || ''),
+      telefono: String(data.get('telefono') || ''),
+      mensaje: `Solicitud de cita para ${selectedBookingDate}`
+    });
+    return;
+  }
+
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.dataset.origText = submitBtn.textContent;
+    submitBtn.textContent = 'Agendando...';
   }
 
   const bookingData = {
-    nombre: data.get('nombre') || '',
-    telefono: data.get('telefono') || '',
-    canal: data.get('canal') || 'WhatsApp Call/Chat',
+    nombre: String(data.get('nombre') || '').trim(),
+    telefono: String(data.get('telefono') || '').trim(),
+    canal: String(data.get('canal') || 'WhatsApp Call/Chat'),
     fecha: selectedBookingDate,
     hora: selectedBookingSlot,
     tipo: 'Cita Agendada Native Scheduler',
+    mensaje: `Cita solicitada para ${selectedBookingDate} a las ${selectedBookingSlot} (PT) vía ${data.get('canal') || 'WhatsApp Call/Chat'}.`,
     pagina: window.location.pathname
   };
 
-  // Submit to Web3Forms & Firebase
-  if (typeof sendEmailNotification === 'function') {
-    sendEmailNotification(bookingData);
-  }
-  if (typeof saveToFirebaseCRM === 'function') {
-    saveToFirebaseCRM(bookingData);
+  // Submit to Web3Forms & Firebase in parallel and await delivery
+  const [emailOk, crmOk] = await Promise.all([
+    sendEmailNotification(bookingData),
+    saveToFirebaseCRM(bookingData)
+  ]);
+
+  if (!emailOk && !crmOk) {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = submitBtn.dataset.origText || 'Solicitar Orientación →';
+    }
+    showFormError(form, 'No pudimos registrar la cita automáticamente. Confírmela directo por WhatsApp:', bookingData);
+    return;
   }
 
   form.style.display = 'none';
@@ -529,9 +617,9 @@ function handleNativeBookingSubmit(event) {
   const msg = document.getElementById('booking-confirmation-msg');
   const waBtn = document.getElementById('booking-wa-confirm-btn');
 
-  msg.textContent = `Su consulta para el ${bookingData.fecha} a las ${bookingData.hora} vía ${bookingData.canal} ha sido registrada.`;
+  msg.textContent = `Su solicitud de orientación para el ${bookingData.fecha} a las ${bookingData.hora} (hora Pacífico) vía ${bookingData.canal} ha sido registrada.`;
   
-  const waMsg = `Hola Guía Federal, acabo de agendar una consulta de 15 min para el ${bookingData.fecha} a las ${bookingData.hora}.\nNombre: ${bookingData.nombre}\nTeléfono: ${bookingData.telefono}`;
+  const waMsg = `Hola Guía Federal, acabo de agendar una orientación de 15 min para el ${bookingData.fecha} a las ${bookingData.hora} (PT).\nNombre: ${bookingData.nombre}\nTeléfono: ${bookingData.telefono}\nCanal: ${bookingData.canal}`;
   waBtn.href = `https://wa.me/${nexConfig.whatsappNumber}?text=${encodeURIComponent(waMsg)}`;
   
   successView.style.display = 'block';

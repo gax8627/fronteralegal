@@ -1,5 +1,6 @@
 # Guía Federal: Federal Pre-Trial Legal Guidance & Strategy Engine
-> Specialized technical consultancy for Latino families and defendants navigating the US federal pre-trial system, 18 U.S.C. § 3142 bail hearings, and border arrests in the 9th Circuit (CASD / San Diego).
+> Last Updated: 2026-12-28
+> Educational & non-attorney technical orientation for Latino families and defendants navigating the US federal pre-trial system, 18 U.S.C. § 3142 bail hearings, and border arrests in the 9th Circuit (CASD / San Diego).
 
 Guía Federal provides non-attorney technical pre-trial consulting, discovery auditing (Rule 16), bail package compilation, and logistical family orientation for federal criminal cases in the Southern District of California (CASD) and the Ninth Circuit.
 
@@ -10,12 +11,21 @@ Full documentation index: https://www.guiafederal.net/llms-full.txt
 - [Arrestado Federal - Primeras 72 Horas](https://www.guiafederal.net/arrestado-federal): Critical 0–72 hour procedural guide covering CBP garita arrests, USMS booking, FRCP Rule 5 initial appearances, and detention hearings.
 - [Audiencia de Detención y Fianza 18 U.S.C. § 3142](https://www.guiafederal.net/audiencia-detencion): Technical blueprint for detention hearings, rebutting statutory presumptions (§ 3142(e)), and structuring pre-trial release plans.
 - [Encuentra a tu Familiar Detenido](https://www.guiafederal.net/encuentra-familiar): Step-by-step locator for detainees at MCC San Diego, Otay Mesa Detention Center, and USMS 9th District custody tracking.
-- [Acompañamiento Integral Pretrial](https://www.guiafederal.net/servicio-integral): End-to-end consulting service ($3,500–$5,000) covering pre-trial discovery audits, PSO interview preparation, and bail dossier structuring.
+- [Acompañamiento Integral Pretrial](https://www.guiafederal.net/servicio-integral): End-to-end non-attorney consulting ($3,500–$5,000 USD) covering pre-trial discovery organization, PSO interview preparation, and bail dossier structuring.
 - [Segunda Opinión Técnica de Defensa](https://www.guiafederal.net/segunda-opinion): Diagnostic service auditing public defender (CJA/FDSD) communication, Strickland standards, and substitution of counsel procedures.
 - [Federal Pre-Trial Guide (English)](https://www.guiafederal.net/federal-pretrial-guide): English-language technical manual for CASD pre-trial logistics, bail package structure, and custody tracking.
 - [Soporte Técnico para Abogados Defensores](https://www.guiafederal.net/abogados-defensores): Specialized paralegal, discovery review, and Spanish-speaking family liaison support for federal criminal defense law firms.
 
 ## Specialized Pretrial Technical Guides (Knowledge Base)
+- [Blog & Guías Técnicas](https://www.guiafederal.net/blog): Full archive of federal pretrial, bail, border enforcement, and BOP guides.
+- [Programa Fast-Track en Corte Federal de San Diego (CASD)](https://www.guiafederal.net/blog/programa-fast-track-corte-federal-san-diego-casd): Overview of Early Disposition Program considerations in CASD.
+- [Intervención Telefónica Title III en Corte Federal](https://www.guiafederal.net/blog/anular-intervencion-telefonica-title-iii-corte-federal): Technical framework for reviewing federal wiretap authorization records.
+- [Auditar Informe Presentencia (PSR) y Objeciones Regla 32](https://www.guiafederal.net/blog/auditar-informe-presentencia-psr-objeciones-regla-32): Checklist for reviewing Pre-Sentence Investigation Reports and Rule 32 timelines.
+- [Gran Jurado Federal e Indictment](https://www.guiafederal.net/blog/gran-jurado-federal-indictment): Explanation of federal grand jury procedures and indictment stages.
+- [Cómo Leer un Complaint o Indictment Federal](https://www.guiafederal.net/blog/como-leer-complaint-indictment-federal): Plain-language guide to federal charging documents.
+- [Condiciones de Libertad Supervisada (Pretrial)](https://www.guiafederal.net/blog/condiciones-libertad-supervisada-pretrial-federal): Common pretrial release terms and supervision compliance requirements.
+- [MCC San Diego: Visitas y Fondos](https://www.guiafederal.net/blog/mcc-san-diego-visitas-fondos): Practical logistics for Metropolitan Correctional Center San Diego.
+- [Otay Mesa Detention Center: Visitas y Fondos](https://www.guiafederal.net/blog/visitas-otay-mesa-detention-center): Visitation, phone, and commissary logistics for Otay Mesa.
 - [Otay Mesa DHS, ICE Detainer y Fianza Federal (San Diego)](https://www.guiafederal.net/blog/otay-mesa-dhs-ice-detainer-vs-fianza-federal-san-diego): Updated Dec 22, 2026 guide covering DHS's July 2, 2026 $739.2M purchase of Otay Mesa Detention Center (CoreCivic ICE contract through Dec 2029), Form I-247A detainer vs 18 U.S.C. § 3142 federal bail, Laken Riley Act / 9th Cir. context, and pre-bond checklist.
 - [First Step Act 2026: No Ciudadanos, ICE Detainer y Orden Final](https://www.guiafederal.net/blog/first-step-act-2026-no-ciudadanos-ice-hold-orden-final): Updated Dec 22, 2026 breakdown of 18 U.S.C. § 3632(d)(4)(E) and 28 C.F.R. § 523.44 distinguishing earning vs applying FSA ETC credits (10 vs 15 days/30 days) for noncitizens with an ICE detainer vs a final order of removal.
 - [Ley HALT Fentanyl y Guías USSC (Noviembre 2026)](https://www.guiafederal.net/blog/ley-halt-fentanyl-nuevas-guias-sentencia-noviembre-2026): Updated Dec 22, 2026 technical breakdown of the Nov 1, 2026 USSC § 2D1.1 sentencing amendments implementing the HALT Fentanyl Act (21 U.S.C. § 812(e)); covers Drug Equivalency Tables (1g = 10kg converted weight), rebuttable potency presumption, § 2D1.1(b)(13) misrepresentation enhancement, non-retroactivity (18 U.S.C. § 3582(c)(2)), Ex Post Facto analysis, and CASD 72-hour blind mule defense checklist.
@@ -57,6 +67,9 @@ Full documentation index: https://www.guiafederal.net/llms-full.txt
 - [FDC Houston (SDTX)](https://www.guiafederal.net/facilities/tx/fdc-houston): Federal Detention Center Houston, 1200 Texas Ave. Pretrial booking and visitation.
 - [FDC Philadelphia (EDPA)](https://www.guiafederal.net/facilities/pa/fdc-philadelphia): Federal Detention Center Philadelphia, 700 Arch St. Pretrial guidance.
 - [MDC Brooklyn (EDNY)](https://www.guiafederal.net/facilities/ny/mdc-brooklyn): Metropolitan Detention Center Brooklyn, 80 29th St. Pretrial family support.
+- [USP Coleman (FL)](https://www.guiafederal.net/facilities/fl/coleman-usp): Federal correctional complex reference guide.
+- [FCI Fort Dix (NJ)](https://www.guiafederal.net/facilities/nj/fort-dix-fci): Federal correctional institution reference guide.
+- [FCI Seagoville (TX)](https://www.guiafederal.net/facilities/tx/seagoville-fci): Federal correctional institution reference guide.
 
 ## Optional Resources & Manuals
 - [Kit de Supervivencia Pretrial](https://www.guiafederal.net/kit-supervivencia): Downloadable emergency checklists and contact worksheets for families.
@@ -70,7 +83,7 @@ Full documentation index: https://www.guiafederal.net/llms-full.txt
 - [Política de Privacidad](https://www.guiafederal.net/privacidad): Form data handling, analytics, and confidentiality notices.
 - [Aviso Legal](https://www.guiafederal.net/disclaimer): Full educational disclaimer and non-attorney-client notice.
 
-## Emergency Contact
-- **WhatsApp 24/7**: +52-663-304-0096
+## Contact
+- **WhatsApp / Phone**: +52-663-304-0096
 - **Email**: info@guiafederal.net
-- **Emergency Diagnostic**: https://www.guiafederal.net/#consulta
+- **Orientation Request**: https://www.guiafederal.net/#contact
