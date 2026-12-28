@@ -455,8 +455,8 @@ function injectBookingModalHTML() {
           </div>
         </div>
 
-        <button type="submit" class="btn-cta" style="width:100%; margin-top:1.5rem; padding:0.85rem; font-size:0.95rem; font-weight:700;">Confirmar Cita Gratuita →</button>
-        <div class="cta-trust-badge" style="margin-top:0.75rem;">🛡️ +150 Familias Atendidas en San Diego · 100% Confidencial</div>
+        <button type="submit" class="btn-cta" style="width:100%; margin-top:1.5rem; padding:0.85rem; font-size:0.95rem; font-weight:700;">Solicitar Orientación →</button>
+        <div class="cta-trust-badge" style="margin-top:0.75rem;">🛡️ Orientación Técnica Privada · Sin Privilegio Abogado-Cliente</div>
       </form>
       <div id="booking-success-view" style="display:none; text-align:center; padding:1.5rem 0;">
         <div style="font-size:3rem; margin-bottom:0.5rem;">🎉</div>

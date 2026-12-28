@@ -90,6 +90,7 @@
     }
   ],
   "redirects": [
+    { "source": "/fronteralegal", "destination": "/", "permanent": true },
     { "source": "/fsa", "destination": "/federal-pretrial-guide", "permanent": true },
     { "source": "/fsa-guide", "destination": "/federal-pretrial-guide", "permanent": true },
     { "source": "/rdap", "destination": "/federal-pretrial-guide", "permanent": true },
