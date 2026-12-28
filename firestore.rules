@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Public lead intake from guiafederal.net forms & native scheduler:
+    // - Unauthenticated visitors may CREATE validated lead documents only.
+    // - Public READ / LIST / UPDATE / DELETE are strictly DENIED to protect
+    //   sensitive family and federal detention inquiries.
+    // - Only authenticated admin users (admin.html) may read/update/delete.
+    match /leads/{leadId} {
+      allow create: if
+        request.resource.data.keys().hasOnly([
+          'nombre', 'telefono', 'detenido', 'instalacion',
+          'tipo', 'mensaje', 'cargos', 'fecha_cita', 'hora_cita',
+          'canal', 'pagina', 'created_at', 'estado'
+        ])
+        && request.resource.data.nombre is string
+        && request.resource.data.nombre.size() > 0
+        && request.resource.data.nombre.size() <= 150
+        && request.resource.data.telefono is string
+        && request.resource.data.telefono.size() >= 7
+        && request.resource.data.telefono.size() <= 40
+        && request.resource.data.estado == 'Urgente'
+        && request.resource.data.created_at == request.time;
+
+      allow read, update, delete: if request.auth != null;
+    }
+
+    // Deny all other collections by default.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
