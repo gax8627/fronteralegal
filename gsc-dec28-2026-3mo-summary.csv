@@ -1,0 +1,4 @@
+site,window,source,metric_type,segment,clicks,impressions,ctr_pct,avg_position,impressions_trend,priority,notes
+www.guiafederal.net,3mo (ending 2026-12-28),Mila_Dec28_3mo_manual_report,site_total,All queries,29,8400,0.3,7.0,,P0,Strong page-1 avg pos (7.0) with severe CTR drag (0.3%); prioritize title/meta rewrites
+www.guiafederal.net,3mo (ending 2026-12-28),Mila_Dec28_3mo_manual_report,cluster,mula ciega cluster,1,3372,0.03,,,P0,40% of total site impressions with 1 click; trimmed 70-89 char titles and sharpened compliant CTR metas across 6 pages
+www.guiafederal.net,3mo (ending 2026-12-28),Mila_Dec28_3mo_manual_report,page,Nebbia guide (EN/ES pair),,,,+284%,P0,Fast-growing demand; tightened EN Nebbia title/desc and added Nebbia to ES fianza-corte-federal-san-diego title/desc
